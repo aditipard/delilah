@@ -1,0 +1,24 @@
+# Order matters: it defines the YOLO class indices. Edit emotion mapping to taste.
+# anchor = where inside the bbox (fraction of width, height) the gripper should aim.
+# height_m = grasp height above the table surface (meters). Measure real items!
+items:
+  tissues:
+    emotion: sad
+    prompt: "a small blue pack of tissues"
+    height_m: 0.11
+    anchor: [0.5, 0.5]
+  sunflower:
+    emotion: happy
+    prompt: "a crocheted yellow sunflower with a green stem"
+    height_m: 0.15
+    anchor: [0.5, 0.75]     # lower half of the bbox = the stem, easier to pinch
+  dino:
+    emotion: bored
+    prompt: "a blue stuffed dinosaur plush toy"
+    height_m: 0.14
+    anchor: [0.5, 0.6]
+  reeses:
+    emotion: angry
+    prompt: "a Reese's peanut butter cup in orange wrapper"
+    height_m: 0.017
+    anchor: [0.5, 0.5]
