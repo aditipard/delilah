@@ -4,7 +4,7 @@ Pipeline: capture -> autolabel (OWLv2) -> hand-check -> train (YOLO) -> calibrat
 
 ## Install
     pip install ultralytics transformers torch opencv-python pyyaml pillow   # opencv >= 4.7
-    # ROS 2 side needs: rclpy, cv_bridge, sensor_msgs, geometry_msgs, std_msgs (from your ROS install)
+    # ROS 2 side needs: rclpy, cv_bridge, sensor_msgs, geometry_msgs, std_msgs (from ROS install)
 
 ## Steps
 1. Edit `config/items.yaml` (emotion -> item mapping, measured item heights).
@@ -12,8 +12,8 @@ Pipeline: capture -> autolabel (OWLv2) -> hand-check -> train (YOLO) -> calibrat
    move items around, change lighting, add clutter/distractors, include frames with only some items)
 3. `python scripts/autolabel.py --preview`  then open `data/yolo/preview/` and DELETE bad
    images + labels from `data/yolo/{images,labels}/*/` before training.
-4. `python scripts/train.py`  (try `--model yolov8n-seg.pt` only if you hand-fix masks; the
-   auto-labels here are boxes only, so stick to detection unless you add SAM masks)
+4. `python scripts/train.py`  (try `--model yolov8n-seg.pt` only if hand-fix masks; the
+   auto-labels here are boxes only, so stick to detection unless adding SAM masks)
 5. Calibrate (see docstring in `emotion_fetch/projection.py`): put an ArUco marker flat on the
    table at a measured (x, y, z) in the arm-base frame, run the calibration CLI once.
 6. Run the node (see docstring in `emotion_fetch/vision_node.py`), then test:
