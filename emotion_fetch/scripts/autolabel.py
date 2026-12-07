@@ -54,7 +54,7 @@ def main():
         with torch.no_grad():
             outputs = model(**inputs)
         side = max(w, h)  # OWLv2 pads to a square (bottom/right)
-        res = processor.post_process_object_detection(
+        res = processor.post_process_grounded_object_detection(
             outputs=outputs, threshold=args.thresh,
             target_sizes=torch.tensor([[side, side]], device=device))[0]
 
