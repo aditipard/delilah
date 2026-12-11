@@ -1,0 +1,36 @@
+[INFO] [1796920466.046197074] [v4l2_camera]: Driver: uvcvideo
+[INFO] [1796920466.046403929] [v4l2_camera]: Version: 458766
+[INFO] [1796920466.046426136] [v4l2_camera]: Device: USB2.0_CAM1: USB2.0_CAM1
+[INFO] [1796920466.046436280] [v4l2_camera]: Location: usb-0000:00:14.0-4
+[INFO] [1796920466.046444930] [v4l2_camera]: Capabilities:
+[INFO] [1796920466.046453816] [v4l2_camera]:   Read/write: NO
+[INFO] [1796920466.046462076] [v4l2_camera]:   Streaming: YES
+[INFO] [1796920466.046475204] [v4l2_camera]: Current pixel format: YUYV @ 640x480
+[INFO] [1796920466.145139260] [v4l2_camera]: Available pixel formats: 
+[INFO] [1796920466.145225105] [v4l2_camera]:   MJPG - Motion-JPEG
+[INFO] [1796920466.145237561] [v4l2_camera]:   YUYV - YUYV 4:2:2
+[INFO] [1796920466.145246653] [v4l2_camera]: Available controls: 
+[INFO] [1796920466.145389083] [v4l2_camera]:   Brightness (1) = 0
+[INFO] [1796920466.145528538] [v4l2_camera]:   Contrast (1) = 42
+[INFO] [1796920466.145652503] [v4l2_camera]:   Saturation (1) = 64
+[INFO] [1796920466.145774330] [v4l2_camera]:   Hue (1) = 0
+[INFO] [1796920466.145896759] [v4l2_camera]:   White Balance, Automatic (2) = 1
+[INFO] [1796920466.146023126] [v4l2_camera]:   Gamma (1) = 100
+[INFO] [1796920466.146155119] [v4l2_camera]:   Gain (1) = 0
+[INFO] [1796920466.146278298] [v4l2_camera]:   Power Line Frequency (3) = 1
+[INFO] [1796920466.146401970] [v4l2_camera]:   White Balance Temperature (1) = 4600 [inactive]
+[INFO] [1796920466.146533020] [v4l2_camera]:   Sharpness (1) = 3
+[INFO] [1796920466.146655402] [v4l2_camera]:   Backlight Compensation (1) = 1
+[ERROR] [1796920466.146788105] [v4l2_camera]: Failed getting value for control 10092545: Permission denied (13); returning 0!
+[INFO] [1796920466.146828460] [v4l2_camera]:   Camera Controls (6) = 0
+[INFO] [1796920466.146952182] [v4l2_camera]:   Auto Exposure (3) = 3
+[INFO] [1796920466.147073963] [v4l2_camera]:   Exposure Time, Absolute (1) = 157 [inactive]
+[INFO] [1796920466.147194849] [v4l2_camera]:   Exposure, Dynamic Framerate (2) = 0
+[WARN] [1796920466.148432698] [v4l2_camera]: Control type not currently supported: 6, for control: Camera Controls
+[INFO] [1796920466.151586031] [v4l2_camera]: Starting camera
+[WARN] [1796920466.615289958] [v4l2_camera]: Image encoding not the same as requested output, performing possibly slow conversion: yuv422_yuy2 => rgb8
+[INFO] [1796920466.617876106] [v4l2_camera]: using default calibration URL
+[INFO] [1796920466.617964912] [v4l2_camera]: camera calibration URL: file:///home/team5/.ros/camera_info/usb2.0_cam1:_usb2.0_cam1.yaml
+[ERROR] [1796920466.618024019] [camera_calibration_parsers]: Unable to open camera calibration file [/home/team5/.ros/camera_info/usb2.0_cam1:_usb2.0_cam1.yaml]
+[WARN] [1796920466.618050498] [v4l2_camera]: Camera calibration file /home/team5/.ros/camera_info/usb2.0_cam1:_usb2.0_cam1.yaml not found
+[INFO] [1796920784.481007912] [rclcpp]: signal_handler(SIGINT/SIGTERM)

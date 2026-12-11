@@ -1,0 +1,169 @@
+[INFO] [1796770869.764762683] [delilah_fetch]: Delilah fetch ready. Mode: PLAN ONLY (real arm stays still). Waiting on /target_object
+[INFO] [1796770943.297684563] [delilah_fetch]: STATUS busy:tissues
+[INFO] [1796770947.587277877] [delilah_fetch]: tissues seen at x=0.313 y=-0.015 m
+[twin] tissues: vision [ 0.313 -0.015] -> center [ 0.337 -0.018], yaw 112 deg (visible width 0.06360931134712)
+
+===== GRASP PLANNING =====
+Kinematic candidates: 39
+Checking candidate 1/39
+Checking candidate 2/39
+Checking candidate 3/39
+Checking candidate 4/39
+Checking candidate 5/39
+Checking candidate 6/39
+Checking candidate 7/39
+Checking candidate 8/39
+Checking candidate 9/39
+Checking candidate 10/39
+Checking candidate 11/39
+Checking candidate 12/39
+Pitch: -75
+Yaw offset: 0
+
+===== APPROACH =====
+Approach error (mm): 0.12505065931872966
+
+===== GRASP POSITION =====
+Grasp error (mm): 1.0583102560582685
+Object displacement (mm): 44.96591091935378
+FAILED: Object disturbed
+[twin] attempt 1 failed; trying the next grasp
+
+===== GRASP PLANNING =====
+Kinematic candidates: 38
+Checking candidate 1/38
+Checking candidate 2/38
+Checking candidate 3/38
+Checking candidate 4/38
+Checking candidate 5/38
+Checking candidate 6/38
+Checking candidate 7/38
+Checking candidate 8/38
+Checking candidate 9/38
+Checking candidate 10/38
+Checking candidate 11/38
+Checking candidate 12/38
+Pitch: -15
+Yaw offset: 0
+
+===== APPROACH =====
+Approach error (mm): 0.348447077320382
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.48085285748724144
+Object displacement (mm): 29.689966642221023
+FAILED: Object disturbed
+[twin] attempt 2 failed; trying the next grasp
+
+===== GRASP PLANNING =====
+Kinematic candidates: 37
+Checking candidate 1/37
+Checking candidate 2/37
+Checking candidate 3/37
+Checking candidate 4/37
+Checking candidate 5/37
+Checking candidate 6/37
+Checking candidate 7/37
+Checking candidate 8/37
+Checking candidate 9/37
+Checking candidate 10/37
+Checking candidate 11/37
+Checking candidate 12/37
+Pitch: -60
+Yaw offset: 0
+
+===== APPROACH =====
+Approach error (mm): 0.07404560817256228
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.26594256729454774
+Object displacement (mm): 14.36223876495205
+FAILED: Object disturbed
+[twin] attempt 3 failed; trying the next grasp
+
+===== GRASP PLANNING =====
+Kinematic candidates: 36
+Checking candidate 1/36
+Checking candidate 2/36
+Checking candidate 3/36
+Checking candidate 4/36
+Checking candidate 5/36
+Checking candidate 6/36
+Checking candidate 7/36
+Checking candidate 8/36
+Checking candidate 9/36
+Checking candidate 10/36
+Checking candidate 11/36
+Checking candidate 12/36
+Pitch: -30
+Yaw offset: 0
+
+===== APPROACH =====
+Approach error (mm): 0.4453316518723874
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.9013663359381573
+Object displacement (mm): 85.34164227172491
+FAILED: Object disturbed
+[twin] attempt 4 failed; trying the next grasp
+[INFO] [1796770990.877220745] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place (43.2 s)
+[INFO] [1796770990.877716202] [delilah_fetch]: STATUS failed:tissues:no_safe_plan
+[INFO] [1796771038.876584823] [delilah_fetch]: STATUS busy:tissues
+[INFO] [1796771040.892791855] [delilah_fetch]: tissues seen at x=0.319 y=-0.008 m
+[twin] tissues: vision [ 0.319 -0.008] -> center [ 0.347 -0.011], yaw 174 deg (visible width 0.036610551049051934)
+
+===== GRASP PLANNING =====
+Kinematic candidates: 39
+Checking candidate 1/39
+Checking candidate 2/39
+Pitch: -15
+Yaw offset: 0
+
+===== APPROACH =====
+Approach error (mm): 0.3583652043560876
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.33688532336039245
+Object displacement (mm): 5.553824967135427e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 79.09546249429789
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [ 0.00205429 -0.01448527  0.09342711]
+
+===== PLANNING DELIVERY =====
+Delivery plan found.
+Release clearance (mm): 25.0
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 1.5921869268438782
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 1.1727581951485344
+Actual release gap (mm): 23.78234737394173
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.1  0.07]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.14397909926111302
+Object stationary: True
+Object speed (m/s, rad/s): 1e-05 0.00049
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.07906512910307421, 'distance': -0.00012438904609115702}, {'geometry': 'tray_bottom', 'normal_force': 0.07893554833299611, 'distance': -0.00012419050372988527}, {'geometry': 'tray_bottom', 'normal_force': 0.09183851512101666, 'distance': -0.0001437805568998434}, {'geometry': 'tray_bottom', 'normal_force': 0.09197057450002533, 'distance': -0.00014397909926111514}, {'geometry': 'Wrist_Roll_08c-v1_pad', 'normal_force': 0.0026483023236158615, 'distance': -5.521317776716918e-06}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[INFO] [1796771081.121696915] [delilah_fetch]: Twin: plan ready: 2414 sim steps (40.1 s)
+[INFO] [1796771081.122244439] [delilah_fetch]: STATUS planned:tissues

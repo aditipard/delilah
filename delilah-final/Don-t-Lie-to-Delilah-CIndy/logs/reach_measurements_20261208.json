@@ -1,0 +1,22 @@
+{
+ "note": "aruco_reach.py tests. hardware = /arm_state joint degrees while holding at the hover pose; tag_cam = camera tag centre (arm base, m); measured_offset_m = fixed-jaw fingertip minus tag centre as measured by hand: [forward, left, up].",
+ "tests": [
+  {
+   "label": "A-above",
+   "time": "2026-12-08 ~22:30",
+   "pose": "5 cm step (target fingertip 7 cm above tag)",
+   "hardware": "not read; planned model deg [1.3,25.7,-0.3,69.6,-5.3]",
+   "tag_cam": [
+    0.312,
+    0.001,
+    -0.03495
+   ],
+   "measured_offset_m": [
+    0.04,
+    0.01,
+    0.0
+   ]
+  }
+ ],
+ "grasp_test": "aruco_grasp.py at tag ~(0.32,-0.02): needed --right-cm 3 --down-cm 1 to grasp successfully"
+}

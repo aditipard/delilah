@@ -1,0 +1,8 @@
+names:
+  0: tissues
+  1: sunflower
+  2: dino
+  3: reeses
+path: /home/team5/Delilah_Project/emotion_fetch/data/yolo
+train: images/train
+val: images/val

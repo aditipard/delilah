@@ -1,0 +1,437 @@
+<meta name='dash-one-writer'>
+<meta name='dash-form' content='dashboard'>
+<style>
+  .dl { display: flex; flex-direction: column; gap: var(--cds-gap-xl); font-family: var(--font-anthropic-sans); color: var(--color-fg); }
+  .dl h1 { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); margin: 0; }
+  .dl h2 { font-size: var(--cds-font-size-heading); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-xs); }
+  .dl h3 { font-size: var(--cds-font-size-body); font-weight: var(--cds-font-weight-medium); margin: 0 0 var(--cds-gap-sm); }
+  .dl p { margin: 0; line-height: 1.5; }
+  .dl-lede { max-width: 72ch; margin-top: var(--cds-gap-sm) !important; }
+  .dl-muted { color: var(--color-fg-muted); font-size: var(--cds-font-size-caption); }
+  .dl-grid { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); }
+  .dl-kpis { display: grid; gap: var(--cds-gap-md); grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); }
+  .dl-card { background: var(--color-panel); border: 1px solid var(--color-border-line); border-radius: var(--cds-radius); padding: var(--cds-pad-lg); min-width: 0; }
+  .dl-kpi .dl-big { font-family: var(--font-anthropic-serif); font-weight: 400; font-size: var(--cds-font-size-title); font-variant-numeric: tabular-nums; line-height: 1.2; margin: var(--cds-gap-xs) 0; }
+  .dl-kpi .dl-label { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .dl-unit { font-size: var(--cds-font-size-body); color: var(--color-fg-muted); margin-left: 2px; }
+  .dl-chart { position: relative; min-height: 160px; width: 100%; }
+  .dl-chart svg { display: block; overflow: visible; }
+  .dl-chart text { font-size: var(--cds-font-size-caption); fill: var(--cds-text-secondary); font-family: var(--font-anthropic-sans); }
+  .dl-chart text.dl-val { fill: var(--color-fg); font-variant-numeric: tabular-nums; }
+  .dl-chart .domain, .dl-chart .tick line { stroke: var(--cds-chart-axis); }
+  .dl-chart .dl-gridline { stroke: var(--cds-chart-grid); }
+  .dl-tip { position: absolute; z-index: 2; pointer-events: none; background: var(--cds-surface-popover); border: 1px solid var(--cds-border); box-shadow: var(--cds-shadow-popover); border-radius: var(--cds-radius); padding: var(--cds-pad-xs) var(--cds-pad-sm); font-size: var(--cds-font-size-caption); white-space: pre-line; max-width: 260px; }
+  .dl-legend { display: flex; flex-wrap: wrap; gap: var(--cds-gap-md); font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin: 0 0 var(--cds-gap-sm); padding: 0; list-style: none; }
+  .dl-legend li { display: flex; align-items: center; gap: 6px; }
+  .dl-sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+  .dl-sw-ok { background: var(--color-ok); } .dl-sw-bad { background: var(--color-bad); }
+  .dl-sw-muted { background: var(--cds-chart-muted); } .dl-sw-warn { background: var(--color-warn); }
+  .dl-tablewrap { overflow-x: auto; }
+  .dl table { border-collapse: collapse; width: 100%; font-size: var(--cds-font-size-caption); font-variant-numeric: tabular-nums; }
+  .dl th, .dl td { text-align: left; padding: 6px 8px; border-bottom: 1px solid var(--color-border-line); white-space: nowrap; }
+  .dl th { color: var(--color-fg-muted); font-weight: var(--cds-font-weight-medium); }
+  .dl td.dl-num, .dl th.dl-num { text-align: right; }
+  .dl-stats { display: grid; gap: var(--cds-gap-sm) var(--cds-gap-lg); grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr)); margin-top: var(--cds-gap-md); }
+  .dl-stats div { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .dl-stats b { display: block; font-size: var(--cds-font-size-heading); color: var(--color-fg); font-weight: 400; font-variant-numeric: tabular-nums; }
+  .dl details { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); }
+  .dl details summary { cursor: pointer; color: var(--color-fg); font-size: var(--cds-font-size-body); }
+  .dl details li { margin: 4px 0; line-height: 1.5; }
+  .dl-note { font-size: var(--cds-font-size-caption); color: var(--color-fg-muted); margin-top: var(--cds-gap-sm) !important; }
+</style>
+
+<div class='dl'>
+  <header id='summary'>
+    <h1>Delilah pipeline performance</h1>
+    <p class='dl-lede' data-read lang='en'>From <span data-draw='val' data-source='headline' data-field='first_day' data-row='0' data-fmt='day' class='dash-skeleton'>—</span> to <span data-draw='val' data-source='headline' data-field='last_day' data-row='0' data-fmt='day' class='dash-skeleton'>—</span>, Delilah took <b data-draw='val' data-source='headline' data-field='requests' data-row='0' class='dash-skeleton'>—</b> real-arm fetch requests and delivered <b data-draw='val' data-source='headline' data-field='delivered' data-row='0' class='dash-skeleton'>—</b> objects to the tray. When the arm reached an object it held it <b data-draw='val' data-source='headline' data-field='grasp_success_pct' data-row='0' data-fmt='pct' class='dash-skeleton'>—</b>% of the time. The arm lands within <b data-draw='val' data-source='headline' data-field='arm_error_mean_mm' data-row='0' data-fmt='mm' class='dash-skeleton'>—</b> mm of its plan and the camera repeats itself to <b data-draw='val' data-source='headline' data-field='vision_median_scatter_mm' data-row='0' data-fmt='mm' class='dash-skeleton'>—</b> mm, so most misses come from a consistent aim offset, which grows as objects get closer to the robot.</p>
+  </header>
+
+  <section id='headline' class='dl-kpis' aria-label='Headline figures'>
+    <div class='dl-card dl-kpi' id='kpi-delivered' data-embeddable>
+      <div class='dl-label'>Delivered, of all real-arm requests</div>
+      <div class='dl-big'><span data-draw='val' data-source='headline' data-field='end_to_end_pct' data-row='0' data-fmt='pct' class='dash-skeleton'>—</span><span class='dl-unit'>%</span></div>
+      <div class='dl-muted'><span data-draw='val' data-source='headline' data-field='delivered' data-row='0'>—</span> of <span data-draw='val' data-source='headline' data-field='requests' data-row='0'>—</span> requests, refusals included</div>
+    </div>
+    <div class='dl-card dl-kpi' id='kpi-grasp' data-embeddable>
+      <div class='dl-label'>Grasp success once the arm reached the object</div>
+      <div class='dl-big'><span data-draw='val' data-source='headline' data-field='grasp_success_pct' data-row='0' data-fmt='pct' class='dash-skeleton'>—</span><span class='dl-unit'>%</span></div>
+      <div class='dl-muted'><span data-draw='val' data-source='headline' data-field='delivered' data-row='0'>—</span> of <span data-draw='val' data-source='headline' data-field='executed' data-row='0'>—</span> grasps</div>
+    </div>
+    <div class='dl-card dl-kpi' id='kpi-arm' data-embeddable>
+      <div class='dl-label'>Arm accuracy: gripper vs planned grasp point</div>
+      <div class='dl-big'><span data-draw='val' data-source='headline' data-field='arm_error_mean_mm' data-row='0' data-fmt='mm' class='dash-skeleton'>—</span><span class='dl-unit'>mm</span></div>
+      <div class='dl-muted'>mean; 95% within <span data-draw='val' data-source='headline' data-field='arm_error_p95_mm' data-row='0' data-fmt='mm'>—</span> mm</div>
+    </div>
+    <div class='dl-card dl-kpi' id='kpi-vision' data-embeddable>
+      <div class='dl-label'>Camera precision: repeat sightings of an unmoved item</div>
+      <div class='dl-big'><span data-draw='val' data-source='headline' data-field='vision_median_scatter_mm' data-row='0' data-fmt='mm' class='dash-skeleton'>—</span><span class='dl-unit'>mm</span></div>
+      <div class='dl-muted'>median scatter</div>
+    </div>
+    <div class='dl-card dl-kpi' id='kpi-calib' data-embeddable>
+      <div class='dl-label'>Arm–camera calibration agreement</div>
+      <div class='dl-big'><span data-draw='val' data-source='headline' data-field='calibration_mean_mm' data-row='0' data-fmt='mm' class='dash-skeleton'>—</span><span class='dl-unit'>mm</span></div>
+      <div class='dl-muted'>mean over 10 ArUco tag touches</div>
+    </div>
+    <div class='dl-card dl-kpi' id='kpi-yolo' data-embeddable>
+      <div class='dl-label'>Object detector (YOLO v3) mAP@0.5</div>
+      <div class='dl-big'><span data-draw='val' data-source='headline' data-field='yolo_map50' data-row='0' data-fmt='f3' class='dash-skeleton'>—</span></div>
+      <div class='dl-muted'>203 held-out validation images</div>
+    </div>
+    <div class='dl-card dl-kpi' id='kpi-time' data-embeddable>
+      <div class='dl-label'>Request to delivered (median, current settings)</div>
+      <div class='dl-big'><span data-draw='val' data-source='headline' data-field='median_request_to_delivered_s' data-row='0' data-fmt='s1' class='dash-skeleton'>—</span><span class='dl-unit'>s</span></div>
+      <div class='dl-muted'>since Dec 10</div>
+    </div>
+  </section>
+
+  <section id='funnel-section' class='dl-grid'>
+    <div class='dl-card' id='funnel-card' data-embeddable>
+      <h2>Where fetches stop</h2>
+      <p class='dl-muted'>Each stage as a count and share of all real-arm requests.</p>
+      <div class='dl-chart dash-skeleton' data-draw='funnel' data-source='funnel'></div>
+    </div>
+    <div class='dl-card' id='outcomes-card' data-embeddable>
+      <h2>How each request ended</h2>
+      <ul class='dl-legend'>
+        <li><span class='dl-sw dl-sw-ok'></span>Success</li>
+        <li><span class='dl-sw dl-sw-muted'></span>Refused before moving (safe)</li>
+        <li><span class='dl-sw dl-sw-warn'></span>Not detected</li>
+        <li><span class='dl-sw dl-sw-bad'></span>Failed after moving</li>
+      </ul>
+      <div class='dl-chart dash-skeleton' data-draw='outcomes' data-source='outcomes'></div>
+      <p class='dl-note'>Refusals are the digital twin rejecting a plan before the arm moves: out of reach, a neighbour too close, or no collision-free path.</p>
+    </div>
+  </section>
+
+  <section id='distance-section' class='dl-grid'>
+    <div class='dl-card' id='distance-card' data-embeddable>
+      <h2>Grasp success rises with distance from the robot</h2>
+      <p class='dl-muted'>Share of grasps that delivered, by how far in front of the arm base the camera placed the object.</p>
+      <ul class='dl-legend'>
+        <li><span class='dl-sw' data-sw='0'></span>20–26 cm</li>
+        <li><span class='dl-sw' data-sw='1'></span>26–30 cm</li>
+        <li><span class='dl-sw' data-sw='2'></span>30–34 cm</li>
+      </ul>
+      <div class='dl-chart dash-skeleton' data-draw='distance' data-source='distance'></div>
+      <p class='dl-note'>The arm and camera are both repeatable to a few millimetres, so a success rate that changes with distance points to a consistent aim offset at close range (the low camera sees near objects at a steep angle), not random error.</p>
+    </div>
+    <div class='dl-card' id='trend-card' data-embeddable>
+      <h2>Grasp success over time</h2>
+      <p class='dl-muted'>Grasps in the order they ran, in blocks of 17.</p>
+      <div class='dl-chart dash-skeleton' data-draw='trend' data-source='trend'></div>
+      <div class='dl-tablewrap'>
+        <table data-source='days' data-row-key='day' aria-label='Results by day'>
+          <thead><tr><th data-field='day'>Day</th><th class='dl-num' data-field='requests'>Requests</th><th class='dl-num' data-field='delivered'>Delivered</th><th class='dl-num' data-field='end_to_end_pct'>End to end %</th><th class='dl-num' data-field='grasp_success_pct'>Grasp %</th><th class='dl-num' data-field='median_plan_s'>Plan s</th><th class='dl-num' data-field='median_exec_s'>Motion s</th></tr></thead>
+          <tbody data-draw='days-table'></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section id='objects-section' class='dl-card' data-embeddable>
+    <h2>By object</h2>
+    <div class='dl-tablewrap'>
+      <table data-source='objects' data-row-key='object' aria-label='Results by object'>
+        <thead><tr><th data-field='object'>Object</th><th class='dl-num' data-field='requests'>Requests</th><th class='dl-num' data-field='detected_pct'>Detected %</th><th class='dl-num' data-field='plan_found_pct'>Plan found %</th><th class='dl-num' data-field='grasp_success_pct'>Grasp %</th><th class='dl-num' data-field='delivered'>Delivered</th><th class='dl-num' data-field='end_to_end_pct'>End to end %</th><th class='dl-num' data-field='grip_closed_pct'>Gripper when holding %</th></tr></thead>
+        <tbody data-draw='objects-table'></tbody>
+      </table>
+    </div>
+    <p class='dl-note'>Detected % is of requests, plan found % of detected objects, grasp % of grasps the arm reached. The Reese's is detected least often: it is small and its look varies most with lighting.</p>
+  </section>
+
+  <section id='accuracy-section' class='dl-grid'>
+    <div class='dl-card' id='arm-card' data-embeddable>
+      <h2>Arm accuracy and precision</h2>
+      <p class='dl-muted'>Gripper position from the measured joints vs the planned grasp point. Bias is accuracy (systematic offset); spread is precision.</p>
+      <div class='dl-tablewrap'>
+        <table data-source='arm_axes' data-row-key='axis' aria-label='Arm position error by axis'>
+          <thead><tr><th data-field='axis'>Axis</th><th class='dl-num' data-field='bias_mm'>Bias mm</th><th class='dl-num' data-field='sd_mm'>Spread (SD) mm</th><th class='dl-num' data-field='max_abs_mm'>Worst mm</th><th class='dl-num' data-field='n'>Grasps</th></tr></thead>
+          <tbody data-draw='arm-table'></tbody>
+        </table>
+      </div>
+      <h3 style='margin-top: var(--cds-gap-md)'>Joint tracking</h3>
+      <div class='dl-tablewrap'>
+        <table data-source='arm_joints' data-row-key='joint' aria-label='Joint error'>
+          <thead><tr><th data-field='joint'>Joint</th><th class='dl-num' data-field='grasp_mean_abs_deg'>At grasp, mean °</th><th class='dl-num' data-field='waypoint_mean_abs_deg'>Waypoints, mean °</th><th class='dl-num' data-field='waypoint_p95_deg'>Waypoints, 95% °</th><th class='dl-num' data-field='waypoint_max_deg'>Worst °</th></tr></thead>
+          <tbody data-draw='joints-table'></tbody>
+        </table>
+      </div>
+    </div>
+    <div class='dl-card' id='vision-card' data-embeddable>
+      <h2>Camera precision and calibration</h2>
+      <p class='dl-muted'>Precision: repeat sightings of items left in place during a run. Calibration: the gripper tip touched on an ArUco tag vs where the camera saw the tag.</p>
+      <div class='dl-stats'>
+        <div>Forward spread (SD)<b><span data-draw='val' data-source='vision' data-field='sd_forward_mm' data-row='0' data-fmt='mm'>—</span> mm</b></div>
+        <div>Sideways spread (SD)<b><span data-draw='val' data-source='vision' data-field='sd_left_mm' data-row='0' data-fmt='mm'>—</span> mm</b></div>
+        <div>95% of sightings within<b><span data-draw='val' data-source='vision' data-field='p95_scatter_mm' data-row='0' data-fmt='mm'>—</span> mm</b></div>
+        <div>Sightings compared<b><span data-draw='val' data-source='vision' data-field='sightings' data-row='0'>—</span></b></div>
+      </div>
+      <h3 style='margin-top: var(--cds-gap-lg)'>Calibration touch error</h3>
+      <div class='dl-chart dash-skeleton' data-draw='calibration' data-source='calibration' style='min-height: 140px'></div>
+      <p class='dl-note'>Touches were placed by hand, so part of this error is the touch itself.</p>
+    </div>
+  </section>
+
+  <section id='yolo-section' class='dl-card' data-embeddable>
+    <h2>Object detection (YOLO)</h2>
+    <p class='dl-muted'>Precision: share of detections that are right. Recall: share of objects found. v3 runs the pipeline; v2 is kept as a helper only for the Reese's.</p>
+    <div class='dl-tablewrap'>
+      <table data-source='yolo' data-row-key='model,class' aria-label='YOLO validation by class'>
+        <thead><tr><th data-field='model'>Model</th><th data-field='class'>Class</th><th class='dl-num' data-field='precision'>Precision</th><th class='dl-num' data-field='recall'>Recall</th><th class='dl-num' data-field='mAP50'>mAP@0.5</th><th class='dl-num' data-field='mAP50_95'>mAP@0.5:0.95</th><th class='dl-num' data-field='inference_ms'>ms / image</th></tr></thead>
+        <tbody data-draw='yolo-table'></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id='speech-section' class='dl-grid'>
+    <div class='dl-card' id='speech-card' data-embeddable>
+      <h2>Speech and emotion</h2>
+      <p class='dl-muted'>Wake word, spoken emotion (Vosk), face check (HSEmotion), then the object request.</p>
+      <div class='dl-stats'>
+        <div>Emotion conversations<b><span data-draw='val' data-source='speech' data-field='interactions' data-row='0'>—</span></b></div>
+        <div>Requests published to the robot<b><span data-draw='val' data-source='speech' data-field='published' data-row='0'>—</span></b></div>
+        <div>Object matched the emotion<b><span data-draw='val' data-source='speech' data-field='target_matches_emotion_pct' data-row='0' data-fmt='pct'>—</span>%</b></div>
+        <div>Face gave a clear reading<b><span data-draw='val' data-source='speech' data-field='face_decisive_pct' data-row='0' data-fmt='pct'>—</span>%</b></div>
+        <div>Clear face reading agreed with voice<b><span data-draw='val' data-source='speech' data-field='face_agrees_with_voice_pct' data-row='0' data-fmt='pct'>—</span>%</b></div>
+        <div>Asked the person to confirm<b><span data-draw='val' data-source='speech' data-field='asked_to_confirm' data-row='0'>—</span></b></div>
+        <div>Face check length (median)<b><span data-draw='val' data-source='speech' data-field='median_face_obs_s' data-row='0' data-fmt='s2'>—</span> s</b></div>
+        <div>Voice reply synthesis (median)<b><span data-draw='val' data-source='speech' data-field='median_tts_synth_s' data-row='0' data-fmt='s2'>—</span> s</b></div>
+      </div>
+      <p class='dl-note'>With no clear face reading, the spoken emotion is used; when face and voice disagree, Delilah asks. There is no ground-truth label for how people felt, so emotion accuracy itself is not measured.</p>
+    </div>
+    <div class='dl-card' id='emotions-card' data-embeddable>
+      <h2>Emotions heard and the object each one asks for</h2>
+      <div class='dl-chart dash-skeleton' data-draw='emotions' data-source='emotions'></div>
+    </div>
+  </section>
+
+  <section id='timing-section' class='dl-card' data-embeddable>
+    <h2>How long each stage takes</h2>
+    <p class='dl-muted'>Bar: median. Tick: 90th percentile. Planning, motion and the total are since Dec 10 (current settings).</p>
+    <div class='dl-chart dash-skeleton' data-draw='timing' data-source='timing'></div>
+  </section>
+
+  <details id='notes'>
+    <summary>Definitions and caveats</summary>
+    <ul>
+      <li><b>Requests</b> are real-arm fetches with a final result. Tries stopped by hand mid-run (<span data-draw='val' data-source='headline' data-field='interrupted' data-row='0'>—</span>) and probe or plan-only runs are left out.</li>
+      <li><b>Delivered</b> means the gripper held the object through the lift and the arm completed the tray drop and return home. The tray drop itself is not checked by a camera.</li>
+      <li><b>Grasp success</b> counts only grasps where the arm reached the object without a safety stop.</li>
+      <li><b>Arm accuracy</b> comes from the joint encoders through the arm model at each grasp pose, so it measures the motors and control, not the calibration. Arm–camera agreement is the separate calibration figure.</li>
+      <li><b>Camera precision</b> uses items that sat still as neighbours during a run (3 or more sightings within 2 cm); it is not a ground-truth position error.</li>
+      <li>These runs span three days of tuning (reach limits, speeds, aim offsets, grasp styles), so overall rates mix old and new settings and include deliberate reach tests.</li>
+      <li>All figures are recomputed from the robot's logs by <code>metrics/pipeline_metrics.py</code>; the detector figures come from <code>metrics/yolo_val.py</code>.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+(function () {
+  const NL = String.fromCharCode(10);
+  const F = {
+    int: (v) => d3.format(',')(v),
+    pct: (v) => d3.format('.1f')(v),
+    pct0: (v) => d3.format('.0f')(v),
+    mm: (v) => d3.format('.1f')(v),
+    s: (v) => d3.format('.0f')(v),
+    s1: (v) => d3.format('.1f')(v),
+    s2: (v) => d3.format('.2f')(v),
+    f3: (v) => d3.format('.3f')(v),
+    day: (v) => {
+      const s = String(v);
+      return d3.utcFormat('%b %-d, %Y')(new Date(Date.UTC(+s.slice(0, 4), +s.slice(4, 6) - 1, +s.slice(6, 8))));
+    },
+  };
+  window.dlF = F;
+
+  dash.draw('val', (el) => {
+    const d = dash.data(el.getAttribute('data-source'));
+    if (d.status === 'loading') return;
+    el.classList.remove('dash-skeleton');
+    const row = d.status === 'ok' && d.data.length ? d.data[0] : null;
+    const v = row ? row[el.getAttribute('data-field')] : null;
+    if (v == null) { el.textContent = '—'; return; }
+    const fmt = F[el.getAttribute('data-fmt') || 'int'];
+    el.textContent = el.getAttribute('data-fmt') === 'day' ? fmt(v) : fmt(+v);
+  });
+
+  // Legend swatches that follow the series colors
+  dash.onData(() => {
+    document.querySelectorAll('.dl-sw[data-sw]').forEach((s) => {
+      s.style.background = dash.colors[+s.getAttribute('data-sw')] || 'var(--cds-chart-muted)';
+    });
+  });
+
+  function tooltip(el, sel, text) {
+    const t = document.createElement('div');
+    t.className = 'dl-tip';
+    t.hidden = true;
+    el.appendChild(t);
+    sel.on('pointerenter pointermove', (ev, r) => {
+      t.textContent = text(r);
+      t.hidden = false;
+      const b = el.getBoundingClientRect();
+      const x = Math.min(ev.clientX - b.left + 12, el.clientWidth - t.offsetWidth - 4);
+      t.style.left = Math.max(0, x) + 'px';
+      t.style.top = (ev.clientY - b.top + 14) + 'px';
+    }).on('pointerleave', () => { t.hidden = true; });
+  }
+
+  function chart(name, id, fn) {
+    dash.draw(name, (el) => {
+      const d = dash.data(id);
+      if (d.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      if (d.status === 'error') { el.textContent = 'This chart could not load its data.'; return; }
+      if (d.status !== 'ok' || !d.data.length) { el.textContent = '—'; return; }
+      el.replaceChildren();
+      fn(el, d.data);
+    });
+  }
+
+  function labelWidth(svg, labels) {
+    const g = svg.append('g');
+    let w = 0;
+    labels.forEach((l) => { w = Math.max(w, g.append('text').text(l).node().getComputedTextLength()); });
+    g.remove();
+    return w;
+  }
+
+  // Horizontal bars with the value printed at the end
+  function hbar(el, rows, o) {
+    const W = Math.max(260, el.clientWidth), rowH = 30;
+    const svg = d3.select(el).append('svg').attr('width', W).attr('role', 'img').attr('aria-label', o.aria);
+    const left = Math.min(labelWidth(svg, rows.map(o.label)) + 10, W * 0.45);
+    const valW = labelWidth(svg, rows.map(o.text)) + 10;
+    svg.attr('height', rows.length * rowH + 4);
+    const x = d3.scaleLinear().domain([0, o.max || d3.max(rows, o.value) || 1]).range([0, Math.max(40, W - left - valW)]);
+    const row = svg.append('g').attr('transform', `translate(${left},2)`)
+      .selectAll('g').data(rows).join('g').attr('transform', (r, i) => `translate(0,${i * rowH})`);
+    row.append('text').attr('x', -8).attr('y', rowH / 2).attr('dy', '0.35em').attr('text-anchor', 'end').text(o.label);
+    row.append('rect').attr('y', 6).attr('height', rowH - 12).attr('rx', 2)
+      .attr('width', (r) => Math.max(1, x(o.value(r)))).style('fill', (r, i) => o.color(r, i));
+    if (o.tick) {
+      row.filter((r) => o.tick(r) != null).append('line').attr('x1', (r) => x(o.tick(r))).attr('x2', (r) => x(o.tick(r)))
+        .attr('y1', 3).attr('y2', rowH - 3).style('stroke', 'var(--color-fg)').style('stroke-width', 2);
+    }
+    row.append('text').attr('class', 'dl-val').attr('y', rowH / 2).attr('dy', '0.35em')
+      .attr('x', (r) => x(Math.max(o.value(r), o.tick && o.tick(r) != null ? o.tick(r) : 0)) + 6).text(o.text);
+    row.append('rect').attr('width', W).attr('x', -left).attr('height', rowH).style('fill', 'transparent');
+    tooltip(el, row, o.tip);
+  }
+
+  // Vertical bars, optionally grouped
+  function vbar(el, groups, keys, o) {
+    const W = Math.max(260, el.clientWidth), H = 200, m = { t: 18, r: 4, b: 26, l: 34 };
+    const svg = d3.select(el).append('svg').attr('width', W).attr('height', H).attr('role', 'img').attr('aria-label', o.aria);
+    const x0 = d3.scaleBand().domain(groups).range([m.l, W - m.r]).paddingInner(0.2).paddingOuter(0.05);
+    const x1 = d3.scaleBand().domain(keys).range([0, x0.bandwidth()]).padding(0.08);
+    const y = d3.scaleLinear().domain([0, 100]).range([H - m.b, m.t]);
+    svg.append('g').selectAll('line').data([25, 50, 75, 100]).join('line').attr('class', 'dl-gridline')
+      .attr('x1', m.l).attr('x2', W - m.r).attr('y1', y).attr('y2', y);
+    svg.append('g').attr('transform', `translate(${m.l},0)`).call(d3.axisLeft(y).tickValues([0, 25, 50, 75, 100]).tickFormat((v) => v + '%').tickSize(0))
+      .call((g) => g.select('.domain').remove());
+    const xa = svg.append('g').attr('transform', `translate(0,${H - m.b})`).call(d3.axisBottom(x0).tickSize(0));
+    xa.selectAll('text').attr('dy', '1em');
+    const bars = svg.append('g').selectAll('g').data(o.rows).join('g')
+      .attr('transform', (r) => `translate(${x0(o.group(r)) + x1(o.key(r))},0)`);
+    bars.append('rect').attr('y', (r) => y(o.value(r) || 0)).attr('height', (r) => y(0) - y(o.value(r) || 0))
+      .attr('width', x1.bandwidth()).attr('rx', 2).style('fill', (r) => o.color(r));
+    if (x1.bandwidth() >= 24) {
+      bars.append('text').attr('class', 'dl-val').attr('x', x1.bandwidth() / 2).attr('text-anchor', 'middle')
+        .attr('y', (r) => y(o.value(r) || 0) - 4).text((r) => (o.value(r) == null ? '' : d3.format('.0f')(o.value(r)) + '%'));
+    }
+    bars.append('rect').attr('y', m.t).attr('height', H - m.t - m.b).attr('width', x1.bandwidth()).style('fill', 'transparent');
+    tooltip(el, bars, o.tip);
+  }
+
+  chart('funnel', 'funnel', (el, rows) => hbar(el, rows, {
+    aria: 'Bar chart of fetch requests reaching each pipeline stage',
+    label: (r) => r.stage, value: (r) => +r.count, color: () => dash.colors[0],
+    text: (r) => `${r.count} (${d3.format('.0f')(r.pct_of_requests)}%)`,
+    tip: (r) => `${r.stage}: ${r.count}${NL}${d3.format('.1f')(r.pct_of_requests)}% of requests` +
+      (r.pct_of_previous != null ? `${NL}${d3.format('.1f')(r.pct_of_previous)}% of the stage before` : ''),
+  }));
+
+  const kindColor = { 'Success': 'var(--color-ok)', 'Refused before moving': 'var(--cds-chart-muted)',
+    'Not detected': 'var(--color-warn)', 'Failed after moving': 'var(--color-bad)' };
+  chart('outcomes', 'outcomes', (el, rows) => hbar(el, rows, {
+    aria: 'Bar chart of how each fetch request ended',
+    label: (r) => r.outcome, value: (r) => +r.count, color: (r) => kindColor[r.kind] || 'var(--cds-chart-muted)',
+    text: (r) => `${r.count} (${d3.format('.0f')(r.pct)}%)`,
+    tip: (r) => `${r.outcome}: ${r.count} requests${NL}${d3.format('.1f')(r.pct)}% · ${r.kind}`,
+  }));
+
+  chart('distance', 'distance', (el, rows) => {
+    const groups = [...new Set(rows.map((r) => r.object))];
+    const keys = [...new Set(rows.map((r) => r.distance))];
+    const name = (g) => (g === 'all' ? 'All' : g === 'reeses' ? 'Reese’s' : g[0].toUpperCase() + g.slice(1));
+    vbar(el, groups.map(name), keys, {
+      aria: 'Grouped bar chart of grasp success by distance for each object',
+      rows: rows.filter((r) => r.tries > 0), group: (r) => name(r.object), key: (r) => r.distance,
+      value: (r) => (r.success_pct == null ? null : +r.success_pct),
+      color: (r) => dash.colors[keys.indexOf(r.distance)],
+      tip: (r) => `${name(r.object)}, ${r.distance}${NL}${r.delivered} of ${r.tries} grasps delivered (${d3.format('.0f')(r.success_pct)}%)`,
+    });
+  });
+
+  chart('trend', 'trend', (el, rows) => vbar(el, rows.map((r) => r.block), ['x'], {
+    aria: 'Bar chart of grasp success in blocks of 17 grasps over time',
+    rows, group: (r) => r.block, key: () => 'x', value: (r) => +r.success_pct, color: () => dash.colors[0],
+    tip: (r) => `${r.block}${NL}${r.from} – ${r.to}${NL}${r.delivered} of ${r.tries} delivered (${d3.format('.0f')(r.success_pct)}%)`,
+  }));
+
+  chart('calibration', 'calibration', (el, rows) => hbar(el, rows, {
+    aria: 'Bar chart of the arm-camera error for each calibration touch',
+    label: (r) => `Touch ${r.touch}`, value: (r) => +r.error_mm, color: () => dash.colors[1],
+    text: (r) => `${d3.format('.0f')(r.error_mm)} mm`, tip: (r) => `Touch ${r.touch}: ${d3.format('.1f')(r.error_mm)} mm`,
+  }));
+
+  const emoName = { happy: 'Happy → sunflower', angry: 'Angry → Reese’s', sad: 'Sad → tissues', bored: 'Bored → dino' };
+  chart('emotions', 'emotions', (el, rows) => hbar(el, rows, {
+    aria: 'Bar chart of emotions heard and the object each one requests',
+    label: (r) => emoName[r.emotion] || r.emotion, value: (r) => +r.count, color: () => dash.colors[0],
+    text: (r) => String(r.count), tip: (r) => `${emoName[r.emotion] || r.emotion}: ${r.count} conversations`,
+  }));
+
+  chart('timing', 'timing', (el, rows) => hbar(el, rows, {
+    aria: 'Bar chart of the median and 90th percentile time of each pipeline stage',
+    label: (r) => r.stage, value: (r) => +r.median_s, tick: (r) => +r.p90_s, color: () => dash.colors[0],
+    text: (r) => `${d3.format('.0f')(r.median_s)} s · 90%: ${d3.format('.0f')(r.p90_s)} s`,
+    tip: (r) => `${r.stage} (${r.n} runs)${NL}median ${r.median_s} s, 90th percentile ${r.p90_s} s${NL}fastest ${r.min_s} s, slowest ${r.max_s} s`,
+  }));
+
+  function table(name, id, cols) {
+    dash.draw(name, (tb) => {
+      const d = dash.data(id);
+      if (d.status === 'loading') return;
+      tb.replaceChildren();
+      if (d.status !== 'ok') {
+        const td = tb.insertRow().insertCell();
+        td.colSpan = cols.length;
+        td.textContent = d.status === 'error' ? 'This table could not load its data.' : '—';
+        return;
+      }
+      d.data.forEach((r) => {
+        const tr = tb.insertRow();
+        cols.forEach((c) => {
+          const td = tr.insertCell();
+          const v = r[c.f];
+          td.textContent = v == null ? '—' : c.fmt ? c.fmt(+v) : String(v);
+          if (c.fmt) td.className = 'dl-num';
+        });
+      });
+    });
+  }
+  const p1 = (v) => d3.format('.1f')(v), p2 = (v) => d3.format('.2f')(v), p3 = (v) => d3.format('.3f')(v), n0 = (v) => d3.format(',')(v);
+  table('days-table', 'days', [{ f: 'day' }, { f: 'requests', fmt: n0 }, { f: 'delivered', fmt: n0 }, { f: 'end_to_end_pct', fmt: p1 },
+    { f: 'grasp_success_pct', fmt: p1 }, { f: 'median_plan_s', fmt: p1 }, { f: 'median_exec_s', fmt: p1 }]);
+  table('objects-table', 'objects', [{ f: 'object' }, { f: 'requests', fmt: n0 }, { f: 'detected_pct', fmt: p1 }, { f: 'plan_found_pct', fmt: p1 },
+    { f: 'grasp_success_pct', fmt: p1 }, { f: 'delivered', fmt: n0 }, { f: 'end_to_end_pct', fmt: p1 }, { f: 'grip_closed_pct', fmt: p1 }]);
+  table('arm-table', 'arm_axes', [{ f: 'axis' }, { f: 'bias_mm', fmt: p2 }, { f: 'sd_mm', fmt: p2 }, { f: 'max_abs_mm', fmt: n0 }, { f: 'n', fmt: n0 }]);
+  table('joints-table', 'arm_joints', [{ f: 'joint' }, { f: 'grasp_mean_abs_deg', fmt: p2 }, { f: 'waypoint_mean_abs_deg', fmt: p2 },
+    { f: 'waypoint_p95_deg', fmt: p2 }, { f: 'waypoint_max_deg', fmt: p1 }]);
+  table('yolo-table', 'yolo', [{ f: 'model' }, { f: 'class' }, { f: 'precision', fmt: p3 }, { f: 'recall', fmt: p3 }, { f: 'mAP50', fmt: p3 },
+    { f: 'mAP50_95', fmt: p3 }, { f: 'inference_ms', fmt: p1 }]);
+})();
+</script>

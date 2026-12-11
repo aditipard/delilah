@@ -1,0 +1,40 @@
+[WARN] [1796942826.260047622] [robot_node]: MOTORS ARE ON. The arm follows arm_commands. Keep a hand on the power switch.
+[INFO] [1796942828.579115705] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942830.582895706] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942832.578989154] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942834.578762846] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942836.578756252] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942838.578927796] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942840.578766505] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942842.578764467] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942844.582317332] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942846.578830001] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942848.579430858] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942850.580470085] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942852.578877061] [robot_node]: Shoulder motor load: 0
+Traceback (most recent call last):
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 164, in <module>
+    main()
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 153, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 918, in _spin_once_impl
+    raise handler.exception()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+    await call_coroutine()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 454, in _execute
+    await await_or_execute(tmr.callback)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 131, in on_timer
+    self.arm_state_pub.publish(Float64MultiArray(data=self.read_arm()))
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+    self.__publisher.publish(msg)
+rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423

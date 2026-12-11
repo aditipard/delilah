@@ -1,0 +1,882 @@
+[WARN] [1796932174.627714047] [robot_node]: MOTORS ARE ON. The arm follows arm_commands. Keep a hand on the power switch.
+[INFO] [1796932176.647085644] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932178.648411791] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932180.638840983] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932182.637743955] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932184.637700783] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932186.638623766] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932188.641198972] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932190.638433935] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932192.656789045] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932194.648275609] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932196.660232673] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932198.658171555] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932200.648646032] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932202.642611554] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932204.654956996] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932206.646008338] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932208.648953499] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932210.640103259] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932212.637816135] [robot_node]: Shoulder motor load: 0
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 6.217948717948718}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 8.525641025641026}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 11.85897435897436}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 14.871794871794872}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 18.012820512820515}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 21.08974358974359}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 24.230769230769234}}
+[INFO] [1796932214.637931277] [robot_node]: Shoulder motor load: -40
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 27.24358974358974}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 30.44871794871795}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 33.58974358974359}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 36.666666666666664}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 39.743589743589745}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 42.88461538461539}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 45.8974358974359}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 49.1025641025641}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 52.11538461538461}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 55.256410256410255}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 58.333333333333336}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 61.47435897435897}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 64.61538461538461}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 67.62820512820512}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 70.83333333333333}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 73.91025641025641}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 77.05128205128204}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 80.12820512820512}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 83.33333333333333}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 86.28205128205128}}
+[INFO] [1796932216.642965260] [robot_node]: Shoulder motor load: -24
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 89.42307692307692}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{'arm_gripper.pos': {'original goal_pos': 100.0, 'safe goal_pos': 92.5}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 95.51282051282051}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 98.65384615384616}}
+[INFO] [1796932218.642497924] [robot_node]: Shoulder motor load: -20
+[INFO] [1796932220.643625194] [robot_node]: Shoulder motor load: 20
+[INFO] [1796932222.645275229] [robot_node]: Shoulder motor load: 0
+[INFO] [1796932224.644629075] [robot_node]: Shoulder motor load: 32
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 92.5,
+                           'safe goal_pos': 93.14102564102564}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 85.0,
+                           'safe goal_pos': 91.66666666666667}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 77.5,
+                           'safe goal_pos': 87.94871794871796}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{'arm_gripper.pos': {'original goal_pos': 70.0, 'safe goal_pos': 85.0}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 62.5,
+                           'safe goal_pos': 81.85897435897436}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 55.0,
+                           'safe goal_pos': 78.71794871794872}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 47.5,
+                           'safe goal_pos': 75.57692307692308}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 40.0,
+                           'safe goal_pos': 72.43589743589745}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 32.5,
+                           'safe goal_pos': 69.35897435897436}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 25.0,
+                           'safe goal_pos': 66.21794871794872}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 17.5,
+                           'safe goal_pos': 63.07692307692308}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 10.0,
+                           'safe goal_pos': 59.935897435897445}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 2.5,
+                           'safe goal_pos': 56.73076923076923}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 53.52564102564103}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 50.320512820512825}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 47.17948717948718}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 43.97435897435897}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 40.83333333333333}}
+[INFO] [1796932226.638065645] [robot_node]: Shoulder motor load: 28
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 37.628205128205124}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 34.42307692307692}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 31.41025641025641}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 28.076923076923073}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 25.064102564102562}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 21.923076923076923}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 18.78205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 15.705128205128208}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 12.628205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 9.487179487179489}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 6.538461538461538}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 3.8461538461538467}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 1.9230769230769234}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.8974358974358969}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+[INFO] [1796932228.638384551] [robot_node]: Shoulder motor load: 28
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128},
+    'arm_shoulder_lift.pos': {   'original goal_pos': 118.85238125754474,
+                                 'safe goal_pos': 119.0}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+[INFO] [1796932230.638414147] [robot_node]: Shoulder motor load: 164
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+[INFO] [1796932232.649132689] [robot_node]: Shoulder motor load: 36
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 0.0,
+                           'safe goal_pos': 0.5128205128205128}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 51.10076596899393,
+                           'safe goal_pos': 10.512820512820513}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 51.10076596899393,
+                           'safe goal_pos': 11.217948717948719}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 58.60076596899393,
+                           'safe goal_pos': 15.0}}
+[INFO] [1796932234.647998381] [robot_node]: Shoulder motor load: 36
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 66.10076596899394,
+                           'safe goal_pos': 17.820512820512818}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 73.60076596899394,
+                           'safe goal_pos': 21.025641025641026}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 81.10076596899394,
+                           'safe goal_pos': 24.166666666666668}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 88.60076596899394,
+                           'safe goal_pos': 27.115384615384613}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 96.10076596899394,
+                           'safe goal_pos': 30.256410256410255}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 33.33333333333333}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 36.47435897435898}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 39.42307692307692}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 42.56410256410256}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 45.64102564102564}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 48.84615384615385}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 51.92307692307692}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 55.06410256410256}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 58.205128205128204}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 61.34615384615385}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 64.35897435897436}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{'arm_gripper.pos': {'original goal_pos': 100.0, 'safe goal_pos': 67.5}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 70.57692307692308}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 73.65384615384616}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 76.73076923076923}}
+[INFO] [1796932236.647991994] [robot_node]: Shoulder motor load: 36
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 79.8076923076923}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 82.94871794871796}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 85.96153846153847}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 89.1025641025641}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 92.17948717948718}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 95.12820512820512}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_gripper.pos': {   'original goal_pos': 100.0,
+                           'safe goal_pos': 98.2051282051282}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 153.13444287235257,
+                                 'safe goal_pos': 153.54945054945054}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 152.6169438008525,
+                                 'safe goal_pos': 153.28571428571428}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 152.30644435795244,
+                                 'safe goal_pos': 153.1978021978022}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 152.2071566344869,
+                                 'safe goal_pos': 153.1098901098901}}
+[INFO] [1796932238.638221019] [robot_node]: Shoulder motor load: 240
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 152.20294454365245,
+                                 'safe goal_pos': 153.02197802197801}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 152.10094250815084,
+                                 'safe goal_pos': 153.02197802197801}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 151.80966019798885,
+                                 'safe goal_pos': 153.02197802197801}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 151.37741353006442,
+                                 'safe goal_pos': 153.02197802197801}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 150.9010878249618,
+                                 'safe goal_pos': 153.02197802197801}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 150.47905571760646,
+                                 'safe goal_pos': 153.02197802197801}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 150.12774583646558,
+                                 'safe goal_pos': 152.93406593406593}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.85507373855074,
+                                 'safe goal_pos': 152.84615384615384}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.63194332075273,
+                                 'safe goal_pos': 152.58241758241758}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.43897724141578,
+                                 'safe goal_pos': 152.23076923076923}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.31460361799662,
+                                 'safe goal_pos': 151.87912087912088}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.22170840195727,
+                                 'safe goal_pos': 151.43956043956044}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.20023330206826,
+                                 'safe goal_pos': 151.0}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.2643702968019,
+                                 'safe goal_pos': 150.73626373626374}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.38272969456284,
+                                 'safe goal_pos': 150.3846153846154}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.55450002811762,
+                                 'safe goal_pos': 150.03296703296704}}
+[INFO] [1796932240.646574723] [robot_node]: Shoulder motor load: 204
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 149.0099242347022,
+                                 'safe goal_pos': 149.15384615384616}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 148.26177848658602,
+                                 'safe goal_pos': 149.15384615384616}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 147.3391936369464,
+                                 'safe goal_pos': 149.06593406593407}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 146.47736643622747,
+                                 'safe goal_pos': 149.06593406593407}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 145.84759330172966,
+                                 'safe goal_pos': 149.06593406593407}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 145.39508451862906,
+                                 'safe goal_pos': 149.06593406593407}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 145.07816045355497,
+                                 'safe goal_pos': 148.97802197802199}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 144.82985499989312,
+                                 'safe goal_pos': 148.97802197802199}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 144.65007764781944,
+                                 'safe goal_pos': 148.97802197802199}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 144.4703002957458,
+                                 'safe goal_pos': 148.97802197802199}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 144.29052294367213,
+                                 'safe goal_pos': 148.97802197802199}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 144.11074559159846,
+                                 'safe goal_pos': 148.97802197802199}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 143.9309682395248,
+                                 'safe goal_pos': 148.97802197802199}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 143.75119088745112,
+                                 'safe goal_pos': 148.8901098901099}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 143.57141353537747,
+                                 'safe goal_pos': 148.8901098901099}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 143.3916361833038,
+                                 'safe goal_pos': 148.8901098901099}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 143.21185883123013,
+                                 'safe goal_pos': 148.8021978021978}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 143.03208147915646,
+                                 'safe goal_pos': 148.71428571428572}}
+[INFO] [1796932242.639178041] [robot_node]: Shoulder motor load: 244
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 142.8523041270828,
+                                 'safe goal_pos': 148.62637362637363}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 142.67252677500915,
+                                 'safe goal_pos': 148.62637362637363}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 142.49274942293547,
+                                 'safe goal_pos': 148.62637362637363}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 142.3129720708618,
+                                 'safe goal_pos': 148.62637362637363}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 142.13319471878813,
+                                 'safe goal_pos': 148.53846153846155}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 141.9534173667145,
+                                 'safe goal_pos': 148.53846153846155}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 141.77364001464082,
+                                 'safe goal_pos': 148.53846153846155}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 141.59386266256715,
+                                 'safe goal_pos': 148.53846153846155}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 141.41408531049348,
+                                 'safe goal_pos': 148.53846153846155}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 141.23430795841983,
+                                 'safe goal_pos': 148.27472527472528}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 141.05453060634613,
+                                 'safe goal_pos': 148.01098901098902}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 140.8747532542725,
+                                 'safe goal_pos': 147.74725274725276}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 140.69497590219882,
+                                 'safe goal_pos': 147.3956043956044}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 140.51519855012515,
+                                 'safe goal_pos': 147.13186813186815}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 140.3354211980515,
+                                 'safe goal_pos': 146.86813186813185}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 140.15564384597783,
+                                 'safe goal_pos': 146.86813186813185}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 139.97586649390416,
+                                 'safe goal_pos': 146.78021978021977}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 139.7960891418305,
+                                 'safe goal_pos': 146.78021978021977}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 139.61631178975682,
+                                 'safe goal_pos': 146.69230769230768}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 139.43653443768318,
+                                 'safe goal_pos': 146.6043956043956}}
+[INFO] [1796932244.640981136] [robot_node]: Shoulder motor load: 240
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 139.2567570856095,
+                                 'safe goal_pos': 146.6043956043956}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 139.07697973353584,
+                                 'safe goal_pos': 146.6043956043956}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 138.89720238146217,
+                                 'safe goal_pos': 146.42857142857142}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 138.7174250293885,
+                                 'safe goal_pos': 146.42857142857142}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 138.53764767731485,
+                                 'safe goal_pos': 146.42857142857142}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 138.35787032524118,
+                                 'safe goal_pos': 146.42857142857142}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 138.1780929731675,
+                                 'safe goal_pos': 146.42857142857142}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 137.99831562109387,
+                                 'safe goal_pos': 146.42857142857142}}
+WARNING:lerobot.robots.utils:Relative goal position magnitude had to be clamped to be safe.
+{   'arm_shoulder_lift.pos': {   'original goal_pos': 137.99831562109387,
+                                 'safe goal_pos': 146.42857142857142}}
+[INFO] [1796932246.637741078] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932248.638717581] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932250.639955770] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932252.655003739] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932254.657645612] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932256.641856355] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932258.644032591] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932260.638716585] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932262.649733643] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932264.644583421] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932266.649051760] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932268.642026706] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932270.644539317] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932272.641982564] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932274.638404455] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932276.644983232] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932278.644233025] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932280.639768321] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932282.644647262] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932284.651135104] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932286.641405990] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932288.639328937] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932290.643022707] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932292.637890338] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932294.639518311] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932296.643225492] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932298.645066215] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932300.640952210] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932302.639953405] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932304.643983908] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932306.642209418] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932308.657175075] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932310.657304644] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932312.662547078] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932314.652652753] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932316.641222692] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932318.641002648] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932320.647618945] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932322.638976320] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932324.640162575] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932326.638647139] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932328.645794952] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932330.638412354] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932332.640641945] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932334.640210283] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932336.639205407] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932338.656959529] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932340.638115936] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932342.649227728] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932344.640508480] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932346.640586394] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932348.652106516] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932350.637692802] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932352.645243753] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932354.643390652] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932356.647788763] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932358.641908700] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932360.644448553] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932362.640823008] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932364.647036791] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932366.645698292] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932368.654536744] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932370.649216696] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932372.638810985] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932374.638744502] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932376.642672839] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932378.639474296] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932380.646290222] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932382.649739073] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932384.643674649] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932386.640219583] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932388.638546513] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932390.651053869] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932392.647394699] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932394.647095514] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932396.648210967] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932398.641436386] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932400.648085463] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932402.647656489] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932404.641361718] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932406.642975103] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932408.641613721] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932410.639981860] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932412.641977763] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932414.639012662] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932416.644991869] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932418.648066895] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932420.651955996] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932422.639999530] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932424.640966007] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932426.646491230] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932428.643815922] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932430.641742058] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932432.640068884] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932434.641611687] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932436.638165598] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932438.642762555] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932440.640269833] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932442.645045106] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932444.639241415] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932446.641633862] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932448.649858319] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932450.648241993] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932452.639567191] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932454.637937760] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932456.648514982] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932458.643709197] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932460.638799068] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932462.638418577] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932464.640847359] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932466.649055491] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932468.645862833] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932470.648020116] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932472.641749471] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932474.640798305] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932476.641599740] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932478.646339357] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932480.638614869] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932482.646030336] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932484.642000376] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932486.638496428] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932488.646997937] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932490.648587628] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932492.638994577] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932494.653738497] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932496.641168207] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932498.647685207] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932500.639961475] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932502.640012363] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932504.640478474] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932506.646327873] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932508.641031758] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932510.639475606] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932512.642477170] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932514.642548386] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932516.647538947] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932518.640161294] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932520.640004729] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932522.638783434] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932524.641148008] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932526.640772859] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932528.644264015] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932530.641169794] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932532.640198360] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932534.641985772] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932536.640551335] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932538.645023845] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932540.641222401] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932542.646742515] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932544.647171277] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932546.637837434] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932548.643308162] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932550.642836405] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932552.642972125] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932554.645562897] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932556.647561116] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932558.644033567] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932560.644417784] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932562.644188060] [robot_node]: Shoulder motor load: 64
+[INFO] [1796932564.646187579] [robot_node]: Shoulder motor load: 64
+Traceback (most recent call last):
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 164, in <module>
+    main()
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 153, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

@@ -1,0 +1,67 @@
+[WARN] [1796942195.163914301] [robot_node]: MOTORS ARE ON. The arm follows arm_commands. Keep a hand on the power switch.
+[INFO] [1796942197.481341891] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942199.481357932] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942201.490921851] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942203.490643179] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942205.489350164] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942207.483116362] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942209.490449596] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942211.487767332] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942213.484464517] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942215.486355324] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942217.488316468] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942219.490020888] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942221.483943693] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942223.491203710] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942225.495627417] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942227.489671413] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942229.487710447] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942231.490452426] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942233.491970005] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942235.484836829] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942237.483344473] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942239.485247845] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942241.482385916] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942243.485949858] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942245.499331165] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942247.491795326] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942249.480887103] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942251.480514479] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942253.480848636] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942255.489676282] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942257.486560282] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942259.487116840] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942261.489368962] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942263.484499693] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942265.484936752] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942267.491344333] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942269.486319610] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942271.491027745] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942273.486334369] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942275.488327297] [robot_node]: Shoulder motor load: 0
+Traceback (most recent call last):
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 164, in <module>
+    main()
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 153, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 918, in _spin_once_impl
+    raise handler.exception()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+    await call_coroutine()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 454, in _execute
+    await await_or_execute(tmr.callback)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 131, in on_timer
+    self.arm_state_pub.publish(Float64MultiArray(data=self.read_arm()))
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+    self.__publisher.publish(msg)
+rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423

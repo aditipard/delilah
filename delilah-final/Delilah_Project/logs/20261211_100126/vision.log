@@ -1,0 +1,12 @@
+[INFO] [1797001289.596901927] [vision_node]: Helper models for: ['reeses']
+[INFO] [1797001289.623571516] [vision_node]: Ready. Items: ['tissues', 'sunflower', 'dino', 'reeses']
+[INFO] [1797001352.366479846] [vision_node]: Target set to: tissues
+[INFO] [1797001356.770749404] [vision_node]: Target set to: None
+[INFO] [1797001713.023376912] [vision_node]: Target set to: tissues
+[INFO] [1797001715.150170863] [vision_node]: Target set to: None
+[INFO] [1797002282.391807913] [vision_node]: Target set to: sunflower
+[INFO] [1797002294.576734749] [vision_node]: Target set to: None
+[INFO] [1797002369.437971533] [vision_node]: Target set to: tissues
+[INFO] [1797002371.975054536] [vision_node]: Target set to: None
+[INFO] [1797002516.427410354] [vision_node]: Target set to: tissues
+[INFO] [1797002518.108277442] [vision_node]: Target set to: None

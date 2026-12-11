@@ -1,0 +1,26 @@
+# Order matters: it defines the YOLO class indices. Edit emotion mapping to taste.
+# anchor = where inside the bbox (fraction of width, height) the gripper should aim.
+# height_m = grasp height above the table surface (meters). Measure real items!
+items:
+  tissues:
+    emotion: sad
+    prompt: "a small blue pack of tissues"
+    height_m: 0.0
+    anchor: [0.5, 1]
+  sunflower:
+    emotion: happy
+    prompt: "a crocheted yellow sunflower with a green stem"
+    height_m: 0.0
+    anchor: [0.5, 1.0]     # lower half of the bbox = the stem, easier to pinch
+  dino:
+    emotion: bored
+    prompt: "a blue stuffed dinosaur plush toy"
+    height_m: 0.0
+    anchor: [0.5, 1.0]
+  reeses:
+    emotion: angry
+    prompt: "a Reese's peanut butter cup in orange wrapper"
+    height_m: 0.0          # bottom-centre of the box lies ON the table (exact height)
+    anchor: [0.5, 1.0]     # pushed back to the cup centre by fetch.yaml center_offset_m (27 mm,
+                           # measured vs the ArUco tag at 7 spots, 2026-12-08: ~6 mm error; the
+                           # old box-centre-at-top-height aim was ~40 mm too close to the robot)

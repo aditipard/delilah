@@ -1,0 +1,10 @@
+data/raw/
+data/raw_laptop/
+data/intrinsics/
+data/calib/
+data/yolo/images/
+runs/
+__pycache__/
+*.pyc
+*.pt
+!models/*.pt

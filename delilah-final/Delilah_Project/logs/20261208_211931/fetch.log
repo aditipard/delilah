@@ -1,0 +1,60 @@
+[twin] wrist_flex limited to servo 12..75 deg (model 52..115)
+[twin] wrist_roll limited to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[INFO] [1796782775.412802855] [delilah_fetch]: Delilah fetch ready. Mode: PROBE (arm stops at the grasp pose, no grasp). Waiting on /target_object
+[INFO] [1796783745.413420744] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796783747.480630890] [delilah_fetch]: reeses seen at x=0.339 y=-0.005 m
+[twin] reeses: vision [ 0.339 -0.005] -> center [ 0.339 -0.005], yaw 86 deg (visible width 0.028091858090575853)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  53.9 -7.3]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Adaptive attempts: 24
+Kinematic candidates: 12
+Checking candidate 1/12
+Pitch: -75
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.7523819617997884
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.34812582158503497
+Object displacement (mm): 1.0408340855860843e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Traceback (most recent call last):
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 215, in <module>
+    main()
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 203, in main
+    node.run()
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 183, in run
+    self.fetch(self.request)
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 152, in fetch
+    plan = self.twin.plan(name, xy, yaw, scene, real_arm=arm, view=self.view,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/digital_twin.py", line 283, in plan
+    plan = self.attempt(target, placements, real_arm, view, candidates, failed)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/digital_twin.py", line 365, in attempt
+    ok = controller.execute(target, self.objects[target])
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/control/pick_and_place.py", line 811, in execute
+    if not self.grasp_and_lift(name, object_config):
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/control/pick_and_place.py", line 475, in grasp_and_lift
+    lift = self.motion.plan_cartesian_path(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/control/motion_planner.py", line 262, in plan_cartesian_path
+    segment = generate_trajectory(
+              ^^^^^^^^^^^^^^^^^^^^
+  File "/home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/control/trajectory.py", line 19, in generate_trajectory
+    raise ValueError("Invalid starting configuration")
+ValueError: Invalid starting configuration

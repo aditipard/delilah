@@ -1,0 +1,78 @@
+[twin] wrist_flex limited at the grasp to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited at the grasp to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[learn] plan memory /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/memory/plan_memory.json: dino 22/27 ok, 4 grasps, reeses 26/35 ok, 5 grasps, sunflower 22/29 ok, 6 grasps, tissues 31/53 ok, 11 grasps
+[INFO] [1796919668.559273067] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796919699.096813492] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796919701.559457490] [delilah_fetch]: reeses seen at x=0.287 y=-0.052 m
+[twin] reeses: vision [ 0.287 -0.052] -> center [ 0.312 -0.062], yaw 70 deg (visible width 0.032959322896976756)
+[twin] obstacle sunflower at [ 0.58  -0.176], kept 10 mm clear
+[twin] obstacle tissues at [ 0.279 -0.099] (nudged 10 mm off an overlap), kept 10 mm clear
+[twin] obstacle dino at [ 0.443 -0.024], kept 10 mm clear
+[learn] predicted grasp pitch-75_jaw135_z-10mm: expected reward +0.53 (evidence 4.48, nearest verified plan 1.1 cm away)
+[learn] predicted grasp pitch-90_jaw150_z-10mm: expected reward +0.35 (evidence 0.12, nearest verified plan 9.5 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+[learn] 2 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 2
+Checking candidate 1/2
+Checking candidate 2/2
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 10 mm from the neighbouring objects
+[twin] reeses: vision [ 0.287 -0.052] -> center [ 0.312 -0.062], yaw 70 deg (visible width 0.032959322896976756)
+[twin] obstacle sunflower at [ 0.58  -0.176], kept 5 mm clear
+[twin] obstacle tissues at [ 0.279 -0.099] (nudged 10 mm off an overlap), kept 5 mm clear
+[twin] obstacle dino at [ 0.443 -0.024], kept 5 mm clear
+[learn] predicted grasp pitch-75_jaw135_z-10mm: expected reward +0.53 (evidence 4.48, nearest verified plan 1.1 cm away)
+[learn] predicted grasp pitch-90_jaw150_z-10mm: expected reward +0.35 (evidence 0.12, nearest verified plan 9.5 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+[learn] 2 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 2
+Checking candidate 1/2
+Checking candidate 2/2
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 5 mm from the neighbouring objects
+[twin] searching for a new grasp keeping 5 mm from the neighbouring objects
+[twin] reeses: vision [ 0.287 -0.052] -> center [ 0.312 -0.062], yaw 70 deg (visible width 0.032959322896976756)
+[twin] obstacle sunflower at [ 0.58  -0.176], kept 5 mm clear
+[twin] obstacle tissues at [ 0.279 -0.099] (nudged 10 mm off an overlap), kept 5 mm clear
+[twin] obstacle dino at [ 0.443 -0.024], kept 5 mm clear
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Searching height offset: 16.1 mm
+Searching height offset: 9.1 mm
+Searching height offset: 20.1 mm
+Adaptive attempts: 2640
+Screened candidates: 0
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Searching height offset: 16.1 mm
+Searching height offset: 9.1 mm
+Searching height offset: 20.1 mm
+Adaptive attempts: 2640
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Searching height offset: 16.1 mm
+Searching height offset: 9.1 mm
+Searching height offset: 20.1 mm
+Adaptive attempts: 2640
+Screened candidates: 0
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Searching height offset: 16.1 mm
+Searching height offset: 9.1 mm

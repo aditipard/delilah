@@ -1,0 +1,52 @@
+robot:
+  name: Delilah
+  model: LeKiwi
+  stationary_base: true
+  allow_motion: true
+ros:
+  arm_state_topic: /arm_state
+  arm_command_topic: /arm_commands
+  base_command_topic: /base_commands
+  target_object_topic: /target_object
+  feedback_timeout: 1.0
+joints:
+  names:
+  - shoulder_pan
+  - shoulder_lift
+  - elbow_flex
+  - wrist_flex
+  - wrist_roll
+  signs:
+  - 1
+  - 1
+  - 1
+  - 1
+  - 1
+  offsets_deg:
+  - 3.5
+  - -98.7
+  - 78.9
+  - 37.9
+  - -9.6
+  limits_deg:
+  - - -118.5
+    - 111.5
+  - - -1.3
+    - 179.7
+  - - -168.9
+    - 16.1
+  - - -100.8
+    - 62.1
+  - - -90.4
+    - 169.6
+  mapping_verified: false
+gripper:
+  closed_percent: 0.0
+  open_percent: 100.0
+safety:
+  max_joint_velocity_deg: 5.0
+  max_joint_step_deg: 0.5
+  tracking_tolerance_deg: 2.0
+  final_tolerance_deg: 1.5
+  settling_timeout: 3.0
+  require_verified_mapping: true

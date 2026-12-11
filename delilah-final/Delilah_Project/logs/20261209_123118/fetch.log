@@ -1,0 +1,266 @@
+[twin] wrist_flex limited to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[INFO] [1796837482.192879264] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796837509.763300866] [delilah_fetch]: STATUS busy:tissues
+[INFO] [1796837511.775771031] [delilah_fetch]: tissues seen at x=0.265 y=0.057 m
+[twin] tissues: vision [0.265 0.057] -> center [0.288 0.063], yaw 135 deg (visible width 0.06336803633444654)
+[twin] obstacle reeses at [ 0.316 -0.115]
+[twin] obstacle dino at [ 0.358 -0.09 ]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: tissues
+Searching height offset: 0.0 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Adaptive attempts: 8
+Kinematic candidates: 12
+Checking candidate 1/12
+Pitch: -75
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.33793948193415657
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.49241234861524247
+Object displacement (mm): 6.938893903907228e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 51.03694666846354
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.01513918 0.00469813 0.12163108]
+
+===== PLANNING DELIVERY =====
+Using collision-checked tray-height release.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.12045786077168243
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.13015476761132247
+Actual release gap (mm): 24.656194138019778
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.07 0.08]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.29138191269992025
+Object stationary: True
+Object speed (m/s, rad/s): 0.00038 0.0195
+Object released: False
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.20194655580953133, 'distance': -0.00029138191269992487}, {'geometry': 'tray_bottom', 'normal_force': 0.12905394980713678, 'distance': -0.00019750151986606734}, {'geometry': 'Wrist_Roll_08c-v1_pad', 'normal_force': 0.03027686023330411, 'distance': -6.245522756292831e-05}]
+Placement verification failed checks: released from gripper
+FAILED: Placement verification failed
+[twin] attempt 1 failed; trying the next grasp
+
+===== GRASP PLANNING =====
+Kinematic candidates: 8
+Checking candidate 1/8
+Pitch: -75
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.3380289247918181
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.49042869844100273
+Object displacement (mm): 5.551115123125783e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 49.72055724700608
+Object retained: True
+FAILED: Lift verification failed
+[twin] attempt 2 failed; trying the next grasp
+
+===== GRASP PLANNING =====
+Kinematic candidates: 4
+Checking candidate 1/4
+Pitch: -75
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.3376555785001157
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.4884650051185242
+Object displacement (mm): 5.551115123125783e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 48.87195442839395
+Object retained: True
+FAILED: Lift verification failed
+[twin] attempt 3 failed; trying the next grasp
+
+===== GRASP PLANNING =====
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+
+===== GRASP PLANNING =====
+Adaptive grasp search: tissues
+Searching height offset: 0.0 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Screened candidates: 14
+Screened candidates: 16
+Screened candidates: 18
+Screened candidates: 22
+Screened candidates: 25
+Screened candidates: 29
+Screened candidates: 32
+Screened candidates: 36
+Screened candidates: 39
+Screened candidates: 41
+Adaptive attempts: 28
+Kinematic candidates: 29
+Checking candidate 1/29
+Pitch: -90
+Yaw offset: 60
+
+===== APPROACH =====
+Approach error (mm): 0.3200539114306223
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.498543053359932
+Object displacement (mm): 3.469446951953614e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object retention lost.
+FAILED: Collision during lift
+[twin] attempt 1 failed; trying the next grasp
+
+===== GRASP PLANNING =====
+Kinematic candidates: 27
+Checking candidate 1/27
+Pitch: -90
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.3200987717178289
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.49792312856934295
+Object displacement (mm): 3.469446951953614e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 49.56846579202614
+Object retained: True
+FAILED: Lift verification failed
+[twin] attempt 2 failed; trying the next grasp
+
+===== GRASP PLANNING =====
+Kinematic candidates: 25
+Checking candidate 1/25
+Pitch: -90
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.3172922544620189
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.49992649797169225
+Object displacement (mm): 3.469446951953614e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 51.148910543455976
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.01731619 0.00307588 0.11262337]
+
+===== PLANNING DELIVERY =====
+Using collision-checked tray-height release.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.29493961337667207
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.2925769860946926
+Actual release gap (mm): 24.110479101819298
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.09 0.06]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.15981418327537955
+Object stationary: True
+Object speed (m/s, rad/s): 7e-05 0.00171
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.06965404434786122, 'distance': -0.0001094517414703167}, {'geometry': 'tray_bottom', 'normal_force': 0.08012616081474844, 'distance': -0.0001258789253454297}, {'geometry': 'tray_bottom', 'normal_force': 0.10232910588350475, 'distance': -0.00015981418327538202}, {'geometry': 'tray_bottom', 'normal_force': 0.09150354400305849, 'distance': -0.00014338699940026902}, {'geometry': 'Wrist_Roll_08c-v1_pad', 'normal_force': 0.008499542321539202, 'distance': -1.7810470549564042e-05}]
+
+===== RETRACTING GRIPPER =====
+Standard retract unavailable; trying the checked reverse-lowering path.
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[twin] Close the viewer to continue.
+[INFO] [1796837720.976158883] [delilah_fetch]: Twin: plan ready: 1881 sim steps (209.1 s)
+[arm] executing 5 segments, ~18 s at 25 deg/s
+[arm] waypoint reached: joint errors [-0.1 -0.3  0.  -0.3 -0.3] deg, sag correction [0. 0. 0. 0. 0.]
+[probe] joints planned [-19.3  18.2  17.2  69.6 -40.3]  measured [-19.1  18.4  17.2  69.9 -40. ]
+[probe] gripper vs plan (mm): forward -1, left -1, up -1  (total 1 mm)
+[arm] retreating along the approach path
+[arm] waypoint reached: joint errors [ 0.4 -0.1  0.2  0.4  0.4] deg, sag correction [0. 0. 0. 0. 0.]
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261209_123521_tissues.csv
+[ERROR] [1796837774.958169945] [delilah_fetch]: gripper closed to 1.5 % with nothing in it
+[INFO] [1796837774.958896759] [delilah_fetch]: STATUS failed:tissues:grasp_missed
+[INFO] [1796837816.011794547] [delilah_fetch]: STATUS busy:dino
+[INFO] [1796837817.286053905] [delilah_fetch]: dino seen at x=0.320 y=-0.073 m
+[twin] dino: vision [ 0.32  -0.073] -> center [ 0.352 -0.086], yaw 98 deg (visible width 0.09302881624252664)
+[twin] obstacle tissues at [0.255 0.006]
+[twin] ignored implausible reeses detection at [ 0.318 -0.117]
+
+===== GRASP PLANNING =====
+Using top-down dinosaur head grasp
+Adaptive grasp search: dino
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+
+===== GRASP PLANNING =====
+Using top-down dinosaur head grasp
+Adaptive grasp search: dino
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[INFO] [1796837834.384627556] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place (17.0 s)
+[INFO] [1796837834.385454668] [delilah_fetch]: STATUS failed:dino:no_safe_plan

@@ -1,0 +1,81 @@
+[twin] wrist_flex limited at the grasp to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited at the grasp to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[learn] plan memory /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/memory/plan_memory.json: dino 47/62 ok, 5 grasps, reeses 31/41 ok, 5 grasps, sunflower 44/59 ok, 8 grasps, tissues 49/81 ok, 13 grasps
+[INFO] [1796947813.657949413] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796948012.480508371] [delilah_fetch]: STATUS busy:sunflower
+[INFO] [1796948016.131140368] [delilah_fetch]: sunflower seen at x=0.295 y=-0.030 m
+[twin] sunflower: vision [ 0.295 -0.03 ] -> center [ 0.332 -0.039], yaw 107 deg (visible width 0.09226184472520238)
+[twin] obstacle tissues at [ 0.295 -0.106], kept 10 mm clear
+[twin] obstacle dino at [0.305 0.099], kept 10 mm clear
+[learn] predicted grasp pitch-90_jaw30_z+55mm: expected reward +1.09 (evidence 2.00, nearest verified plan 0.2 cm away)
+[learn] predicted grasp pitch-90_jaw75_z+60mm: expected reward +1.02 (evidence 2.40, nearest verified plan 3.6 cm away)
+[learn] predicted grasp pitch-90_jaw0_z+50mm: expected reward +0.70 (evidence 0.93, nearest verified plan 4.3 cm away)
+
+===== GRASP PLANNING =====
+[learn] 4 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 4
+Checking candidate 1/4
+Pitch: -90.0
+Yaw offset: 60.0
+
+===== APPROACH =====
+Approach error (mm): 0.12270012112126029
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.4995760144241704
+Object displacement (mm): 1.6890655540890975e-10
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 44.55027935849652
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.02616571 0.00077786 0.14000405]
+
+===== PLANNING DELIVERY =====
+[learn] reusing remembered delivery 1 (release gap 18 mm)
+Using saved delivery trajectories after collision checks.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.29925418420447547
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.29617962267515624
+Actual release gap (mm): 17.90553026790665
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [ 0.05 -0.01]
+Bounding-box bottom estimate: False
+Contact with tray bottom: True
+Bottom clearance error (mm): -21.09645181679953
+Object stationary: True
+Object speed (m/s, rad/s): 0.0002 0.00167
+Object released: True
+Object contacts: [{'geometry': 'floor', 'normal_force': 0.08305106154594795, 'distance': -0.004513316691180998}, {'geometry': 'floor', 'normal_force': 0.007158998601336956, 'distance': -0.00056933996607733}, {'geometry': 'tray_bottom', 'normal_force': 0.13825271223571295, 'distance': -0.0075132845900970635}, {'geometry': 'tray_y_-1', 'normal_force': 0.004226761075245972, 'distance': -0.0004220255382495024}, {'geometry': 'tray_bottom', 'normal_force': 0.06566717160830353, 'distance': -0.0035693399660773305}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[learn] predicted grasp verified in simulation
+[INFO] [1796948031.757671771] [delilah_fetch]: Twin: plan ready: 2592 sim steps (15.5 s)
+[arm] executing 13 moves, ~34 s of motion (joint limits [30, 13, 22, 28, 30] deg/s, 15 deg/s near the object/tray, accel 80 deg/s^2)
+[WARN] [1796948033.138210667] [delilah_fetch]: Busy, ignoring request for tissues
+[arm] waypoint reached: joint errors [ 0.3 -0.4  0.1 -0.2 -0.4] deg, sag correction [0. 0. 0. 0. 0.]
+[probe] joints planned [  5.4  29.5  -9.1  84.6 -31.2]  measured [  5.1  29.9  -9.2  84.7 -30.9]
+[probe] gripper vs plan (mm): forward -1, left +1, up -1  (total 2 mm)
+[arm] retreating along the approach path
+[arm] slowed to 83% for a lagging joint
+[arm] waypoint reached: joint errors [-0.4 -0.6  0.1 -0.5  0.5] deg, sag correction [0. 0. 0. 0. 0.]
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261210_191352_sunflower.csv
+[ERROR] [1796948060.627282012] [delilah_fetch]: gripper closed to 2.8 % with nothing in it
+[INFO] [1796948061.097016631] [delilah_fetch]: Plan memory updated: real_grasp_missed
+[INFO] [1796948061.097574893] [delilah_fetch]: STATUS failed:sunflower:grasp_missed

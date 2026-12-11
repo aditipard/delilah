@@ -1,0 +1,83 @@
+[twin] wrist_flex limited at the grasp to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited at the grasp to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[learn] plan memory /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/memory/plan_memory.json: dino 37/50 ok, 5 grasps, reeses 29/39 ok, 5 grasps, sunflower 36/51 ok, 7 grasps, tissues 41/68 ok, 13 grasps
+[INFO] [1796931872.659928285] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796931876.473902139] [delilah_fetch]: STATUS busy:sunflower
+[INFO] [1796931885.137584144] [delilah_fetch]: sunflower seen at x=0.288 y=-0.061 m
+[twin] sunflower: vision [ 0.288 -0.061] -> center [ 0.306 -0.069], yaw 67 deg (visible width 0.09068457031440431)
+[twin] obstacle reeses at [ 0.422 -0.02 ], kept 10 mm clear
+[learn] predicted grasp pitch-90_jaw75_z+60mm: expected reward +0.94 (evidence 2.20, nearest verified plan 4.5 cm away)
+[learn] predicted grasp pitch-90_jaw75_z+55mm: expected reward +0.88 (evidence 2.22, nearest verified plan 0.8 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+[learn] 2 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 2
+Checking candidate 1/2
+Pitch: -90.0
+Yaw offset: 60.0
+
+===== APPROACH =====
+Approach error (mm): 0.1221699644728778
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.4907783177617735
+Object displacement (mm): 1.6890655540890975e-10
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 49.56667325656771
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.01154348 0.00042452 0.13274258]
+
+===== PLANNING DELIVERY =====
+[learn] reusing remembered delivery 1 (release gap 22 mm)
+Using saved delivery trajectories after collision checks.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.3146875600704829
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.3207413231458427
+Actual release gap (mm): 22.667194130747294
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [ 0.07 -0.02]
+Bounding-box bottom estimate: False
+Contact with tray bottom: True
+Bottom clearance error (mm): -29.552647240325584
+Object stationary: True
+Object speed (m/s, rad/s): 0.00416 0.0223
+Object released: True
+Object contacts: [{'geometry': 'floor', 'normal_force': 0.004851437050871241, 'distance': -0.0004201105902096429}, {'geometry': 'floor', 'normal_force': 0.13020993666731842, 'distance': -0.007089790566939194}, {'geometry': 'tray_bottom', 'normal_force': 0.06343598674902855, 'distance': -0.003420105996115551}, {'geometry': 'tray_y_-1', 'normal_force': 0.1090531703987138, 'distance': -0.00594864782421208}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[learn] predicted grasp verified in simulation
+[INFO] [1796931896.907538697] [delilah_fetch]: Twin: plan ready: 2222 sim steps (11.7 s)
+[arm] executing 13 moves, ~26 s of motion (joint limits [28, 12, 20, 26, 28] deg/s, 10 deg/s near the object/tray, accel 50 deg/s^2)
+[arm] moving to the ready pose first
+[arm] waypoint reached: joint errors [-0.3 -0.5 -1.2 -0.3  0.5] deg, sag correction [-0.1  0.1 -1.4 -0.6  0.2]
+[arm] waypoint reached: joint errors [-0.4 -0.4  1.4  0.3 -0.1] deg, sag correction [-0.1  0.1 -1.4 -0.6  0.2]
+[probe] joints planned [ 15.5  26.1  -6.1  84.9 -24.1]  measured [ 15.9  26.5  -7.5  84.6 -24. ]
+[probe] gripper vs plan (mm): forward +4, left -3, up +2  (total 5 mm)
+[grip] object held at 10.0 %, holding command 0.0 %
+[arm] waypoint reached: joint errors [-0.2 -0.6 -1.2 -0.2 -0.7] deg, sag correction [-0.1  0.1 -1.4 -0.6  0.2]
+[arm] slowed to 79% for a lagging joint
+[arm] slowed to 80% for a lagging joint
+[arm] slowed to 64% for a lagging joint
+[arm] waypoint reached: joint errors [ 0.2 -1.1  0.2  0.  -0.2] deg, sag correction [ 0.3 -2.8 -0.5 -0.8  0.6]
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261210_144457_sunflower.csv
+[INFO] [1796931938.611125226] [delilah_fetch]: Plan memory updated: real_done
+[INFO] [1796931938.611624534] [delilah_fetch]: STATUS done:sunflower

@@ -1,0 +1,90 @@
+[twin] wrist_flex limited to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[INFO] [1796836045.189810724] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796836070.971484995] [delilah_fetch]: STATUS busy:tissues
+[INFO] [1796836073.311281514] [delilah_fetch]: tissues seen at x=0.254 y=0.057 m
+[twin] tissues: vision [0.254 0.057] -> center [0.276 0.064], yaw 137 deg (visible width 0.06258717596192359)
+[twin] obstacle reeses at [ 0.316 -0.116]
+[twin] obstacle dino at [ 0.355 -0.089]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: tissues
+Searching height offset: 0.0 mm
+Screened candidates: 3
+Screened candidates: 6
+Screened candidates: 9
+Screened candidates: 11
+Adaptive attempts: 10
+Kinematic candidates: 11
+Checking candidate 1/11
+Pitch: -90
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.32745683117573154
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.48924375682886034
+Object displacement (mm): 6.938893903907228e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 51.48569432532454
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.01727379 0.00309664 0.11235276]
+
+===== PLANNING DELIVERY =====
+Using collision-checked tray-height release.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.33465777903147087
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.33175392348707305
+Actual release gap (mm): 23.953947599901273
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.05 0.05]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.18377949528352883
+Object stationary: True
+Object speed (m/s, rad/s): 0.00013 0.00336
+Object released: False
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.05368204697918323, 'distance': -8.402684083398744e-05}, {'geometry': 'tray_bottom', 'normal_force': 0.07386608263768656, 'distance': -0.0001161177136990393}, {'geometry': 'tray_bottom', 'normal_force': 0.11854658274380712, 'distance': -0.0001837794952835281}, {'geometry': 'tray_bottom', 'normal_force': 0.09698835565080025, 'distance': -0.00015168862241847624}, {'geometry': 'Wrist_Roll_08c-v1_pad', 'normal_force': 0.01654740768875848, 'distance': -3.461741872049324e-05}]
+Placement verification failed checks: released from gripper
+FAILED: Placement verification failed
+[twin] attempt 1 failed; trying the next grasp
+
+===== GRASP PLANNING =====
+Kinematic candidates: 9
+Checking candidate 1/9
+Pitch: -75
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.33504618544265896
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.48126678862933164
+Object displacement (mm): 1.3877787807814457e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 51.29376069411817
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.01526165 0.00474706 0.12134134]
+
+===== PLANNING DELIVERY =====

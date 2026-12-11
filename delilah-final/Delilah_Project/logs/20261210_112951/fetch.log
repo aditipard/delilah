@@ -1,0 +1,9 @@
+[twin] wrist_flex limited at the grasp to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited at the grasp to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[learn] plan memory /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/memory/plan_memory.json: dino 22/27 ok, 4 grasps, reeses 26/35 ok, 5 grasps, sunflower 22/29 ok, 6 grasps, tissues 31/53 ok, 11 grasps
+[INFO] [1796920196.116083350] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796920253.561293862] [delilah_fetch]: STATUS busy:dino
+[INFO] [1796920256.258791298] [delilah_fetch]: dino seen at x=0.354 y=-0.021 m
+[INFO] [1796920256.369126479] [delilah_fetch]: Twin: dino is too far for its grasp: its near edge is ~29 cm in front of the arm's turntable centre; move it to under 22 cm (about 6 cm closer) (0.0 s)
+[INFO] [1796920256.370695295] [delilah_fetch]: STATUS failed:dino:too_far

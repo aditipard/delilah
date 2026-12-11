@@ -1,0 +1,52 @@
+[WARN] [1796942735.138044088] [robot_node]: MOTORS ARE ON. The arm follows arm_commands. Keep a hand on the power switch.
+[INFO] [1796942737.148269194] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942739.149145822] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942741.152358042] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942743.148636780] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942745.148328053] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942747.148252100] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942749.150955311] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942751.148856001] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942753.152229465] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942755.148349813] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942757.150313210] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942759.148244228] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942761.150416628] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942763.150287990] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942765.149775875] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942767.148804421] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942769.149081609] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942771.148409454] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942773.150999454] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942775.148882405] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942777.148385977] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942779.148925377] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942781.148971627] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942783.148950644] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942785.148313463] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942787.148945191] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942789.148339886] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942791.149114927] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942793.150466421] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942795.148285396] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942797.148791806] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942799.148997233] [robot_node]: Shoulder motor load: 0
+[INFO] [1796942801.148959265] [robot_node]: Shoulder motor load: 0
+Traceback (most recent call last):
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 164, in <module>
+    main()
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 153, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

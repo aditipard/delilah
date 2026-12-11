@@ -1,0 +1,53 @@
+[twin] wrist_flex limited at the grasp to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited at the grasp to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[learn] plan memory /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/memory/plan_memory.json: dino 39/52 ok, 5 grasps, reeses 31/41 ok, 5 grasps, sunflower 40/55 ok, 7 grasps, tissues 47/79 ok, 13 grasps
+[INFO] [1796942828.585325899] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796942828.586901358] [delilah_fetch]: STATUS busy:tissues
+[INFO] [1796942830.996192240] [delilah_fetch]: tissues seen at x=0.359 y=-0.072 m
+[twin] tissues: vision [ 0.359 -0.072] -> center [ 0.381 -0.079], yaw 101 deg (visible width 0.07781670016420789)
+[twin] obstacle sunflower at [0.428 0.019], kept 10 mm clear
+[twin] obstacle reeses at [0.324 0.077], kept 10 mm clear
+[twin] obstacle dino at [0.372 0.109], kept 10 mm clear
+[learn] predicted grasp pitch-75_jaw60_z+40mm: expected reward +0.90 (evidence 1.88, nearest verified plan 4.2 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 10 mm from the neighbouring objects
+[twin] tissues: vision [ 0.359 -0.072] -> center [ 0.381 -0.079], yaw 101 deg (visible width 0.07781670016420789)
+[twin] obstacle sunflower at [0.428 0.019], kept 5 mm clear
+[twin] obstacle reeses at [0.324 0.077], kept 5 mm clear
+[twin] obstacle dino at [0.372 0.109], kept 5 mm clear
+[learn] predicted grasp pitch-75_jaw60_z+40mm: expected reward +0.90 (evidence 1.88, nearest verified plan 4.2 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 5 mm from the neighbouring objects
+[twin] searching for a new grasp keeping 5 mm from the neighbouring objects
+[twin] tissues: vision [ 0.359 -0.072] -> center [ 0.381 -0.079], yaw 101 deg (visible width 0.07781670016420789)
+[twin] obstacle sunflower at [0.428 0.019], kept 5 mm clear
+[twin] obstacle reeses at [0.324 0.077], kept 5 mm clear
+[twin] obstacle dino at [0.372 0.109], kept 5 mm clear
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+Kinematic candidates: 1
+Checking candidate 1/1
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+Kinematic candidates: 1
+Checking candidate 1/1
+FAILED: No screened grasp found
+[INFO] [1796942842.596146165] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place (11.5 s)
+[INFO] [1796942842.596700972] [delilah_fetch]: STATUS failed:tissues:no_safe_plan

@@ -1,0 +1,82 @@
+[twin] wrist_flex limited at the grasp to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited at the grasp to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[learn] plan memory /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/memory/plan_memory.json: dino 21/25 ok, 3 grasps, reeses 24/33 ok, 4 grasps, sunflower 19/24 ok, 4 grasps, tissues 27/48 ok, 10 grasps
+[INFO] [1796851121.464945950] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796851163.845246856] [delilah_fetch]: STATUS busy:dino
+[INFO] [1796851166.587827298] [delilah_fetch]: dino seen at x=0.256 y=0.065 m
+[twin] dino: vision [0.256 0.065] -> center [0.288 0.076], yaw 139 deg (visible width 0.08869025486720146)
+[twin] obstacle sunflower at [ 0.359 -0.098]
+[twin] obstacle tissues at [0.247 0.115]
+[twin] obstacle reeses at [0.293 0.007]
+[learn] predicted grasp pitch-90_jaw75_z+60mm: expected reward +0.90 (evidence 3.42, nearest verified plan 1.1 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+[learn] 1 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 1
+Checking candidate 1/1
+Pitch: -90.0
+Yaw offset: -90.0
+
+===== APPROACH =====
+Approach error (mm): 0.11035657570848363
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.49165730966986837
+Object displacement (mm): 0.00039295899169254736
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 51.30988087634121
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [ 0.01308751 -0.00154298  0.11717442]
+
+===== PLANNING DELIVERY =====
+[learn] reusing remembered delivery 1 (release gap 38 mm)
+Using saved delivery trajectories after collision checks.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.2584768698402127
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.2609394558649897
+Actual release gap (mm): 37.83375933125011
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.05 0.05]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -3.432231132011893
+Object stationary: True
+Object speed (m/s, rad/s): 0.00017 0.00254
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.03318106825320166, 'distance': -0.0010808970837044227}, {'geometry': 'tray_bottom', 'normal_force': 0.033140063038233886, 'distance': -0.0010796406913255834}, {'geometry': 'tray_bottom', 'normal_force': 0.08940480953705077, 'distance': -0.002916412853692}, {'geometry': 'tray_bottom', 'normal_force': 0.08944581475201854, 'distance': -0.0029176692460708394}, {'geometry': 'tray_bottom', 'normal_force': 0.03322207346816954, 'distance': -0.0010821534760832655}, {'geometry': 'tray_bottom', 'normal_force': 0.033181068253201766, 'distance': -0.0010808970837044261}, {'geometry': 'tray_bottom', 'normal_force': 0.08944581475201864, 'distance': -0.002917669246070843}, {'geometry': 'tray_bottom', 'normal_force': 0.08948681996698642, 'distance': -0.002918925638449682}]
+
+===== RETRACTING GRIPPER =====
+Standard retract unavailable; trying the checked reverse-lowering path.
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[learn] predicted grasp verified in simulation
+[INFO] [1796851180.234915437] [delilah_fetch]: Twin: plan ready: 3100 sim steps (13.5 s)
+[arm] executing 13 moves, ~26 s of motion (joint limits [28, 12, 20, 26, 28] deg/s, 10 deg/s near the object/tray, accel 50 deg/s^2)
+[arm] moving to the ready pose first
+[arm] waypoint reached: joint errors [ 0.1 -0.3 -1.3 -0.3 -0.2] deg, sag correction [ 0.1 -0.1 -1.3 -0.5 -0.1]
+[arm] waypoint reached: joint errors [-0.4 -0.2  1.3  0.2  0.5] deg, sag correction [ 0.1 -0.1 -1.3 -0.5 -0.1]
+[probe] joints planned [-18.5  21.3   2.2  81.5  -9.3]  measured [-18.2  21.5   0.9  81.3  -9.9]
+[probe] gripper vs plan (mm): forward +4, left -0, up +2  (total 5 mm)
+[grip] object held at 20.4 %, holding command 10.4 %
+[arm] waypoint reached: joint errors [-0.4 -0.2  1.5  1.  -0.2] deg, sag correction [ 0.1 -0.1 -1.3 -0.5 -0.1]
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261209_161940_dino.csv
+[ERROR] [1796851221.072575285] [delilah_fetch]: Fetch stopped: arm is 15.1 deg from its command (collision or stall)
+[INFO] [1796851221.352628256] [delilah_fetch]: Plan memory updated: real_failed
+[INFO] [1796851221.353091881] [delilah_fetch]: STATUS failed:dino:arm is 15.1 deg from its command (collision or stall)

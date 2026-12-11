@@ -1,0 +1,37 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Pretrained models
+*.onnx
+vosk-model*/
+piper_voices/
+
+# VS Code settings
+.vscode/
+
+# Audio and video recordings
+*.wav
+*.mp3
+*.mp4
+*.avi
+
+# Captured images
+*.jpg
+*.jpeg
+*.png
+
+# Experimental data
+experiment_results.csv
+logs/
+
+# Temporary files
+*.tmp
+
+# Environment variables and credentials
+.env
+.env.*

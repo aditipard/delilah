@@ -1,0 +1,86 @@
+[INFO] [1796771166.419082403] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796771221.595220872] [delilah_fetch]: STATUS busy:tissues
+[INFO] [1796771224.242856891] [delilah_fetch]: tissues seen at x=0.320 y=-0.009 m
+[twin] tissues: vision [ 0.32  -0.009] -> center [ 0.349 -0.012], yaw 144 deg (visible width 0.036875009598579256)
+
+===== GRASP PLANNING =====
+Kinematic candidates: 39
+Checking candidate 1/39
+Checking candidate 2/39
+Pitch: -75
+Yaw offset: -30
+
+===== APPROACH =====
+Approach error (mm): 0.15004618766248082
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.5335710887319698
+Object displacement (mm): 3.736708725176135e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 59.63816944947184
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [ 0.00046131 -0.00327763  0.10408922]
+
+===== PLANNING DELIVERY =====
+Delivery plan found.
+Release clearance (mm): 25.0
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.6260385668503703
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.18837842541284688
+Actual release gap (mm): 24.764667693354845
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.05 0.05]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.13471655127891574
+Object stationary: True
+Object speed (m/s, rad/s): 0.0 0.0
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.0858374999999618, 'distance': -0.0001347165512789164}, {'geometry': 'tray_bottom', 'normal_force': 0.08583749999996185, 'distance': -0.00013471655127891597}, {'geometry': 'tray_bottom', 'normal_force': 0.08583750000003784, 'distance': -0.00013471655127865402}, {'geometry': 'tray_bottom', 'normal_force': 0.08583750000003783, 'distance': -0.00013471655127865446}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[INFO] [1796771326.308385000] [delilah_fetch]: Twin: plan ready: 1794 sim steps (101.9 s)
+[arm] executing 5 segments, ~73 s at 5 deg/s
+[arm] retreating along the approach path
+[ERROR] [1796771416.398694552] [delilah_fetch]: gripper closed to 1.5 % with nothing in it
+[INFO] [1796771416.399329314] [delilah_fetch]: STATUS failed:tissues:grasp_missed
+Traceback (most recent call last):
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 208, in <module>
+    node.hold()
+^^
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 196, in main
+    parser.add_argument("--view", action="store_true",
+        ^^^^^^^^^^
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 177, in run
+    self.busy = False
+    ^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 226, in spin_once
+    executor.spin_once(timeout_sec=timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

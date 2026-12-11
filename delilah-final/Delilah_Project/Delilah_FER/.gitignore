@@ -1,0 +1,35 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# AI model weights
+.deepface/
+weights/
+*.onnx
+*.h5
+*.pth
+
+# Captured images and recordings
+captures/
+recordings/
+*.mp4
+*.avi
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+
+# Logs
+*.log

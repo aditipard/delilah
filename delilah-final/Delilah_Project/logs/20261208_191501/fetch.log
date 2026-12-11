@@ -1,0 +1,108 @@
+[INFO] [1796775305.528225870] [delilah_fetch]: Delilah fetch ready. Mode: PROBE (arm stops at the grasp pose, no grasp). Waiting on /target_object
+[INFO] [1796775312.465093570] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796775316.167100907] [delilah_fetch]: reeses seen at x=0.236 y=0.056 m
+[twin] reeses: vision [0.236 0.056] -> center [0.236 0.056], yaw 108 deg (visible width 0.028572189038014974)
+[twin] obstacle tissues at [ 0.363 -0.165]
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [0. 0. 0. 0. 0.]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: reeses
+Searching height offset: 0.0 mm
+Searching height offset: 3.0 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Screened candidates: 16
+Screened candidates: 20
+Searching height offset: 6.0 mm
+Screened candidates: 24
+Screened candidates: 28
+Screened candidates: 32
+Screened candidates: 36
+Screened candidates: 40
+Adaptive attempts: 79
+Kinematic candidates: 40
+Checking candidate 1/40
+Pitch: -60
+Yaw offset: 30
+
+===== APPROACH =====
+Approach error (mm): 0.36108134003726444
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.3805796547271864
+Object displacement (mm): 1.734723475976807e-15
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 79.56272935758464
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [ 0.00812972 -0.00212468  0.0933489 ]
+
+===== PLANNING DELIVERY =====
+Delivery plan found.
+Release clearance (mm): 25.0
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.2916048408919594
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.2524882523725056
+Actual release gap (mm): 24.95568403562131
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.1  0.08]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.1347165512787839
+Object stationary: True
+Object speed (m/s, rad/s): 0.0 0.0
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.03678750000000004, 'distance': -0.00013471655127878394}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000003, 'distance': -0.0001347165512787829}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000003, 'distance': -0.00013471655127878302}, {'geometry': 'tray_bottom', 'normal_force': 0.036787500000000035, 'distance': -0.00013471655127878405}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[INFO] [1796775531.579941972] [delilah_fetch]: Twin: plan ready: 2080 sim steps (215.3 s)
+[arm] executing 5 segments, ~103 s at 5 deg/s
+[arm] moving to the ready pose first
+[arm] waypoint reached: joint errors [-0.4 -0.3 -0.1 -0.8  0.6] deg, sag correction [0. 0. 0. 0. 0.]
+[arm] waypoint reached: joint errors [-0.3  0.2 -0.6 -0.7  0.4] deg, sag correction [0. 0. 0. 0. 0.]
+[probe] joints planned [-14.7  12.7  69.7  -1.8 116.8]  measured [-14.3  12.5  70.4  -1.1 116.4]
+[probe] gripper vs plan (mm): forward -4, left -2, up -1  (total 4 mm)
+[probe] holding at the grasp pose for 20 s, jaws open
+[probe] joints planned [-14.7  12.7  69.7  -1.8 116.8]  measured [-14.3  12.5  70.4  -1.1 116.4]
+[probe] gripper vs plan (mm): forward -4, left -2, up -1  (total 4 mm)
+[arm] retreating along the approach path
+[arm] waypoint reached: joint errors [ 0.4 -0.2 -1.2 -0.4 -0.2] deg, sag correction [ 0.2 -0.1 -1.3 -0.5 -0.2]
+[arm] tick log: /home/team5/Don-t-Lie-to-Delilah-CIndy/logs/20261208_191851_reeses.csv
+[INFO] [1796775826.568295296] [delilah_fetch]: STATUS probed:reeses
+Traceback (most recent call last):
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 215, in <module>
+    main()
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 203, in main
+    node.run()
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 181, in run
+    rclpy.spin_once(self, timeout_sec=0.1)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 226, in spin_once
+    executor.spin_once(timeout_sec=timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

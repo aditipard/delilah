@@ -1,0 +1,47 @@
+[INFO] [1796957682.838315865] [vision_node]: Helper models for: ['reeses']
+[INFO] [1796957682.850211885] [vision_node]: Ready. Items: ['tissues', 'sunflower', 'dino', 'reeses']
+[INFO] [1796957739.681231669] [vision_node]: Target set to: reeses
+[INFO] [1796957757.485415981] [vision_node]: Target set to: None
+[INFO] [1796957901.670423421] [vision_node]: Target set to: reeses
+[INFO] [1796957917.640085579] [vision_node]: Target set to: None
+[INFO] [1796958003.732330641] [vision_node]: Target set to: reeses
+[INFO] [1796958015.876053822] [vision_node]: Target set to: None
+[INFO] [1796958078.741497742] [vision_node]: Target set to: reeses
+[INFO] [1796958093.237796722] [vision_node]: Target set to: None
+[INFO] [1796958213.853261983] [vision_node]: Target set to: reeses
+[INFO] [1796958227.499055903] [vision_node]: Target set to: None
+[INFO] [1796958342.869685848] [vision_node]: Target set to: reeses
+[INFO] [1796958358.720798014] [vision_node]: Target set to: None
+Traceback (most recent call last):
+  File "/home/team5/Delilah_Project/emotion_fetch/emotion_fetch/vision_node.py", line 204, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 781, in _wait_for_ready_callbacks
+    wait_set.wait(timeout_nsec)
+KeyboardInterrupt
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/team5/Delilah_Project/emotion_fetch/emotion_fetch/vision_node.py", line 211, in <module>
+    main()
+  File "/home/team5/Delilah_Project/emotion_fetch/emotion_fetch/vision_node.py", line 207, in main
+    rclpy.shutdown()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 134, in shutdown
+    _shutdown(context=context)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/utilities.py", line 82, in shutdown
+    context.shutdown()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/context.py", line 129, in shutdown
+    self.__context.shutdown()
+rclpy._rclpy_pybind11.RCLError: failed to shutdown: rcl_shutdown already called on the given context, at ./src/rcl/init.c:333

@@ -1,0 +1,21 @@
+[INFO] [1796777811.540609650] [delilah_fetch]: Delilah fetch ready. Mode: PLAN ONLY (real arm stays still). Waiting on /target_object
+Traceback (most recent call last):
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 215, in <module>
+    main()
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 203, in main
+    node.run()
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 181, in run
+    rclpy.spin_once(self, timeout_sec=0.1)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 226, in spin_once
+    executor.spin_once(timeout_sec=timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

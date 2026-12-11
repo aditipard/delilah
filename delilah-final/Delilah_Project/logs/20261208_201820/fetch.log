@@ -1,0 +1,88 @@
+[twin] wrist_flex limited to servo 12..75 deg (model 52..115)
+[twin] wrist_roll limited to servo -10..25 deg (model -40..-5)
+[INFO] [1796779104.744200350] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796779112.670559416] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796779124.726040325] [delilah_fetch]: STATUS failed:reeses:not_seen
+[INFO] [1796779159.640257379] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796779171.684822768] [delilah_fetch]: STATUS failed:reeses:not_seen
+[INFO] [1796779195.770438259] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796779207.806835394] [delilah_fetch]: STATUS failed:reeses:not_seen
+[INFO] [1796779315.823392841] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796779327.828355813] [delilah_fetch]: STATUS failed:reeses:not_seen
+[INFO] [1796779420.963303494] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796779427.273895637] [delilah_fetch]: reeses seen at x=0.257 y=0.032 m
+[twin] reeses: vision [0.257 0.032] -> center [0.257 0.032], yaw 97 deg (visible width 0.026051349075591923)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  53.9 -7.3]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: reeses
+Searching height offset: 0.0 mm
+Searching height offset: 3.0 mm
+Searching height offset: 6.0 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Adaptive attempts: 4
+Kinematic candidates: 12
+Checking candidate 1/12
+Pitch: -90
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.6969077437301494
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.4995462131612362
+Object displacement (mm): 3.469446951953614e-15
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 79.37999885028312
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [ 0.00883627 -0.00073093  0.10798121]
+
+===== PLANNING DELIVERY =====
+Using collision-checked tray-height release.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.1694859091194943
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.2744080170599413
+Actual release gap (mm): 24.74769248424773
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.1  0.05]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.13471655127878737
+Object stationary: True
+Object speed (m/s, rad/s): 0.0 0.0
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.03678750000000005, 'distance': -0.00013471655127878708}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000006, 'distance': -0.0001347165512787872}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000005, 'distance': -0.0001347165512787868}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000004, 'distance': -0.0001347165512787867}]
+
+===== RETRACTING GRIPPER =====
+Standard retract unavailable; trying the checked reverse-lowering path.
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[INFO] [1796779485.792182388] [delilah_fetch]: Twin: plan ready: 1757 sim steps (58.4 s)
+[arm] executing 5 segments, ~14 s at 25 deg/s
+[arm] moving to the ready pose first
+[arm] waypoint reached: joint errors [-0.4 -0.2 -0.2 -0.9  0.5] deg, sag correction [0. 0. 0. 0. 0.]
+[arm] waypoint reached: joint errors [-0.1 -0.1  0.1 -0.4 -0.4] deg, sag correction [0. 0. 0. 0. 0.]
+[probe] joints planned [-10.   22.7  32.6  52.  -40.3]  measured [ -9.9  22.8  32.5  52.4 -39.8]
+[probe] gripper vs plan (mm): forward -1, left -1, up -0  (total 1 mm)
+[arm] retreating along the approach path
+[arm] waypoint reached: joint errors [ 0.1 -1.3 -1.3 -0.3  0.3] deg, sag correction [ 0.2 -1.3 -1.2 -0.4  0.2]
+[arm] tick log: /home/team5/Don-t-Lie-to-Delilah-CIndy/logs/20261208_202446_reeses.csv
+[ERROR] [1796779534.320863098] [delilah_fetch]: gripper closed to 1.5 % with nothing in it
+[INFO] [1796779534.321328091] [delilah_fetch]: STATUS failed:reeses:grasp_missed

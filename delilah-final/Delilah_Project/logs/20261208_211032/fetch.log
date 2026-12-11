@@ -1,0 +1,14 @@
+[twin] wrist_flex limited to servo 12..75 deg (model 52..115)
+[twin] wrist_roll limited to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[INFO] [1796782237.333838323] [delilah_fetch]: Delilah fetch ready. Mode: PROBE (arm stops at the grasp pose, no grasp). Waiting on /target_object
+[INFO] [1796782263.750620993] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796782268.148171872] [delilah_fetch]: reeses seen at x=0.228 y=0.014 m
+[twin] reeses: vision [0.228 0.014] -> center [0.228 0.014], yaw 90 deg (visible width 0.026260984251100707)
+[twin] obstacle tissues at [ 0.445 -0.263]
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  53.9 -7.3]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Searching height offset: 16.1 mm

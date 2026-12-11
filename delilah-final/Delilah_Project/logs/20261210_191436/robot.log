@@ -1,0 +1,40 @@
+[WARN] [1796948078.952368126] [robot_node]: MOTORS ARE ON. The arm follows arm_commands. Keep a hand on the power switch.
+[INFO] [1796948079.965696595] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948080.963215376] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948081.964097378] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948082.973155898] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948083.975322807] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948084.963711485] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948085.964852507] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948086.963951018] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948087.963761274] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948088.963940369] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948089.963166475] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948090.963851772] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948091.963778756] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948092.963481191] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948093.965518067] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948094.966048570] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948095.968318096] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948096.964606057] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948097.963778079] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948098.963195014] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948099.963841259] [robot_node]: Shoulder motor load: 0
+Traceback (most recent call last):
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 164, in <module>
+    main()
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 153, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

@@ -1,0 +1,119 @@
+[twin] wrist_flex limited to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[INFO] [1796840071.755320146] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796840099.319441776] [delilah_fetch]: STATUS busy:sunflower
+[INFO] [1796840111.408342005] [delilah_fetch]: STATUS failed:sunflower:not_seen
+[INFO] [1796840210.317519064] [delilah_fetch]: STATUS busy:sunflower
+[INFO] [1796840219.695833816] [delilah_fetch]: sunflower seen at x=0.340 y=-0.080 m
+[twin] sunflower: vision [ 0.34 -0.08] -> center [ 0.383 -0.097], yaw 128 deg (visible width 0.07935761393545551)
+[twin] obstacle tissues at [0.305 0.078]
+[twin] obstacle reeses at [ 0.294 -0.084]
+[twin] ignored implausible dino detection at [ 0.259 -0.09 ]
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[INFO] [1796840229.161838592] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place (9.4 s)
+[INFO] [1796840229.162285130] [delilah_fetch]: STATUS failed:sunflower:no_safe_plan
+[INFO] [1796840261.925047471] [delilah_fetch]: STATUS busy:sunflower
+[INFO] [1796840262.849957589] [delilah_fetch]: sunflower seen at x=0.338 y=-0.079 m
+[twin] sunflower: vision [ 0.338 -0.079] -> center [ 0.381 -0.096], yaw 128 deg (visible width 0.07936145443742236)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[INFO] [1796840271.121934456] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place (8.2 s)
+[INFO] [1796840271.122373349] [delilah_fetch]: STATUS failed:sunflower:no_safe_plan
+[INFO] [1796840366.363965770] [delilah_fetch]: STATUS busy:sunflower
+[INFO] [1796840367.448938866] [delilah_fetch]: sunflower seen at x=0.272 y=0.060 m
+[twin] sunflower: vision [0.272 0.06 ] -> center [0.317 0.073], yaw 166 deg (visible width 0.07489521932972115)
+[twin] obstacle tissues at [ 0.298 -0.004]
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 108
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 108
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[INFO] [1796840409.367250881] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place (41.8 s)
+[INFO] [1796840409.368127780] [delilah_fetch]: STATUS failed:sunflower:no_safe_plan
+[INFO] [1796840423.358320686] [delilah_fetch]: STATUS busy:tissues
+[INFO] [1796840427.054651293] [delilah_fetch]: tissues seen at x=0.275 y=-0.003 m
+[twin] tissues: vision [ 0.275 -0.003] -> center [ 0.299 -0.005], yaw 114 deg (visible width 0.06753782751142465)
+[twin] obstacle sunflower at [0.314 0.072]
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Kinematic candidates: 1
+Checking candidate 1/1
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Kinematic candidates: 1
+Checking candidate 1/1
+FAILED: No screened grasp found
+[INFO] [1796840436.642128008] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place (9.5 s)
+[INFO] [1796840436.642683801] [delilah_fetch]: STATUS failed:tissues:no_safe_plan

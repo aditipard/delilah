@@ -1,0 +1,225 @@
+[twin] wrist_flex limited to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[INFO] [1796789915.295180682] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796789967.557251726] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796789970.003508578] [delilah_fetch]: reeses seen at x=0.324 y=-0.096 m
+[twin] reeses: vision [ 0.324 -0.096] -> center [ 0.348 -0.108], yaw 63 deg (visible width 0.03596819323594027)
+[twin] obstacle tissues at [0.543 0.057]
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ 0.   0.   0.  24.6 -7.3]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Adaptive attempts: 12
+Kinematic candidates: 12
+Checking candidate 1/12
+Pitch: -75
+Yaw offset: 30
+
+===== APPROACH =====
+Approach error (mm): 0.17357969286743435
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.3218648404761763
+Object displacement (mm): 5.204170427930421e-15
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 67.60585536682184
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.00833258 0.00026672 0.10687407]
+
+===== PLANNING DELIVERY =====
+Delivery plan found.
+Release clearance (mm): 25.0
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.5760345569026272
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.5602538311512015
+Actual release gap (mm): 25.44235148133952
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.08 0.08]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.13471655127879084
+Object stationary: True
+Object speed (m/s, rad/s): 0.0 0.0
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.03678750000000001, 'distance': -0.00013471655127878963}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000003, 'distance': -0.00013471655127879022}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000005, 'distance': -0.0001347165512787912}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000002, 'distance': -0.0001347165512787906}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[INFO] [1796789985.292845820] [delilah_fetch]: Twin: plan ready: 1834 sim steps (15.2 s)
+[arm] executing 5 segments, ~16 s at 25 deg/s
+[arm] moving to the ready pose first
+[arm] waypoint reached: joint errors [ 0.1 -0.4 -1.4 -0.3  0.1] deg, sag correction [ 0.  -0.2 -1.1 -0.5  0. ]
+[arm] waypoint reached: joint errors [ 0.4  0.5  0.4 -0.3 -0.4] deg, sag correction [ 0.  -0.2 -1.1 -0.5  0. ]
+[probe] joints planned [ 19.7  53.2 -16.5  57.7 -40.3]  measured [ 19.3  52.6 -16.9  57.9 -39.9]
+[probe] gripper vs plan (mm): forward +3, left +1, up +4  (total 5 mm)
+[grip] object held at 11.2 %, holding command 1.2 %
+[arm] waypoint reached: joint errors [-0.5 -0.6  1.2  0.2 -0.3] deg, sag correction [ 0.  -0.2 -1.1 -0.5  0. ]
+[arm] waypoint reached: joint errors [ 0.1 -0.8  0.2 -0.2 -0.2] deg, sag correction [ 0.3 -2.8 -0.3 -0.8  0.4]
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261208_231945_reeses.csv
+[INFO] [1796790057.138994911] [delilah_fetch]: STATUS done:reeses
+[INFO] [1796790079.137235804] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796790080.118213757] [delilah_fetch]: reeses seen at x=0.327 y=0.071 m
+[twin] reeses: vision [0.327 0.071] -> center [0.353 0.078], yaw 105 deg (visible width 0.032298216922177256)
+[twin] obstacle tissues at [0.56  0.058]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Adaptive attempts: 12
+Kinematic candidates: 12
+Checking candidate 1/12
+Pitch: -75
+Yaw offset: 45
+
+===== APPROACH =====
+Approach error (mm): 0.16652697571708727
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.3268160487741888
+Object displacement (mm): 8.673617379884035e-15
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 57.44578990693479
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.00843533 0.00100816 0.10694338]
+
+===== PLANNING DELIVERY =====
+Delivery plan found.
+Release clearance (mm): 25.0
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.2688057636697444
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.5140839237729157
+Actual release gap (mm): 25.41372536734859
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.1  0.05]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.13471655127880994
+Object stationary: True
+Object speed (m/s, rad/s): 0.0 0.0
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.03678749999999989, 'distance': -0.00013471655127877974}, {'geometry': 'tray_bottom', 'normal_force': 0.03678749999999991, 'distance': -0.00013471655127878033}, {'geometry': 'tray_bottom', 'normal_force': 0.036787499999999924, 'distance': -0.00013471655127878039}, {'geometry': 'tray_bottom', 'normal_force': 0.036787499999999904, 'distance': -0.0001347165512787798}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[INFO] [1796790099.932791206] [delilah_fetch]: Twin: plan ready: 1713 sim steps (19.7 s)
+[arm] executing 5 segments, ~14 s at 25 deg/s
+[arm] waypoint reached: joint errors [-0.4  0.3 -0.6 -0.8 -0.4] deg, sag correction [0. 0. 0. 0. 0.]
+[probe] joints planned [-16.9  52.1 -15.   58.6 -40.3]  measured [-16.5  51.8 -14.4  59.4 -39.9]
+[probe] gripper vs plan (mm): forward -3, left -3, up -1  (total 4 mm)
+[grip] object held at 10.4 %, holding command 0.4 %
+[arm] waypoint reached: joint errors [-0.4 -0.5  0.  -0.5 -0.4] deg, sag correction [0. 0. 0. 0. 0.]
+[arm] waypoint reached: joint errors [ 0.  -0.9 -0.3 -0.2 -0. ] deg, sag correction [ 0.4 -2.9 -0.3 -0.7  0.2]
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261208_232140_reeses.csv
+[INFO] [1796790151.959113130] [delilah_fetch]: STATUS done:reeses
+[INFO] [1796790171.237742648] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796790173.595542804] [delilah_fetch]: reeses seen at x=0.231 y=-0.016 m
+[twin] reeses: vision [ 0.231 -0.016] -> center [ 0.257 -0.023], yaw 76 deg (visible width 0.03761003463011073)
+[twin] obstacle tissues at [0.585 0.06 ]
+
+===== GRASP PLANNING =====
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Adaptive attempts: 21
+Kinematic candidates: 12
+Checking candidate 1/12
+Pitch: -90
+Yaw offset: 30
+
+===== APPROACH =====
+Approach error (mm): 0.7875661488508764
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.479976071401056
+Object displacement (mm): 5.204170427930421e-15
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 78.70148063270695
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [ 0.007954   -0.00165419  0.10377142]
+
+===== PLANNING DELIVERY =====
+Using collision-checked tray-height release.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.09206726224803682
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.10354152397048466
+Actual release gap (mm): 24.541662395533255
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.1  0.05]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.13471655127878565
+Object stationary: True
+Object speed (m/s, rad/s): 0.0 0.0
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.036787499999999994, 'distance': -0.0001347165512787854}, {'geometry': 'tray_bottom', 'normal_force': 0.0367875, 'distance': -0.0001347165512787855}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000001, 'distance': -0.00013471655127878502}, {'geometry': 'tray_bottom', 'normal_force': 0.0367875, 'distance': -0.0001347165512787849}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[INFO] [1796790208.182300645] [delilah_fetch]: Twin: plan ready: 1678 sim steps (34.5 s)
+[arm] executing 5 segments, ~14 s at 25 deg/s
+[arm] waypoint reached: joint errors [ 0.5 -0.1  0.1 -0.3 -0.4] deg, sag correction [0. 0. 0. 0. 0.]
+[probe] joints planned [  5.8  20.2  39.5  45.2 -40.3]  measured [  5.3  20.4  39.4  45.4 -39.8]
+[probe] gripper vs plan (mm): forward -0, left +2, up -0  (total 2 mm)
+[grip] object held at 7.1 %, holding command 0.0 %
+[arm] waypoint reached: joint errors [-0.2 -0.5 -1.1  0.1  0.1] deg, sag correction [-0.2 -0.3 -0.9  0.2 -0.2]
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261208_232328_reeses.csv
+[ERROR] [1796790254.458080369] [delilah_fetch]: Fetch stopped: arm is 16.2 deg from its command (collision or stall)
+[INFO] [1796790254.458569023] [delilah_fetch]: STATUS failed:reeses:arm is 16.2 deg from its command (collision or stall)

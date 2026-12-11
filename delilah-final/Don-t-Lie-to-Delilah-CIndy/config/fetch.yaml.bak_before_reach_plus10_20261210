@@ -1,0 +1,137 @@
+
+# Real-robot fetch: speech/face -> /target_object -> vision -> digital twin -> real arm.
+# All positions are in the arm-base frame (x forward, y left, z up, meters), the
+# same frame used by emotion_fetch's calibration and by kinematics/.
+
+vision:
+  # emotion_fetch calibration (used to know where the camera is, so a detected
+  # front-bottom edge can be pushed back to the object's center).
+  calib_yaml: "/home/team5/backups for Movement Delihkajsa/Delilah_Project/emotion_fetch/config/calib.yaml"
+  locate_timeout_s: 12.0     # give up if no stable /item_pose arrives in this time
+  poses_to_average: 3        # median of this many stable /item_pose messages
+  expected_frame_id: arm_base
+
+  # Distance from the point vision reports to the object's footprint center,
+  # measured along the camera's viewing direction. vision_node aims at the
+  # bottom-center of the bounding box (the object's FRONT edge) for upright
+  # items, so this is about half of the object's depth.
+  center_offset_m:
+    tissues: 0.0115
+    sunflower: 0.020
+    dino: 0.0225
+    reeses: 0.027        # vision aims at the cup's bottom-centre (vision_config/items.yaml);
+                         # 27 mm measured against the ArUco tag (vision_vs_tag.py)
+
+  # Reachable area for a detected item. Anything outside is rejected.
+  workspace:
+    x: [0.12, 0.42]
+    y: [-0.22, 0.22]
+  # Farthest x (m, as vision reports it) each object can be grasped at.
+  # Simulation, 2026-12-09: the dino's top-down head grasp fails from 0.30 m
+  # even without any calibration limits (arm reach).
+  # Re-tested 2026-12-10 (y = +-4 cm, current plan memory): dino still fails
+  # from 0.30; sunflower plans to 0.31, tissues to 0.36, Reese's to 0.34
+  # (0.36 failed on one side). Old values: sunflower 0.28, tissues/reeses 0.32.
+  max_reach_x_m:
+    dino: 0.29
+    sunflower: 0.31
+    tissues: 0.36
+    reeses: 0.34
+
+twin:
+  # Real arm poses that collide in the twin (e.g. a folded rest pose touching
+  # the base) are replaced by this pose as the plan's start. The real arm is
+  # first moved here with a plain joint move.
+  ready_pose_deg: [0, 0, 0, 0, 0]
+  # After placing, go back to the pose the real arm started in (otherwise the
+  # simulation's home pose, all zeros).
+  return_to_start_pose: true
+  # Simulated attempts. A failed attempt (e.g. the gripper nudged the object)
+  # rebuilds the scene and tries the next grasp candidate.
+  max_attempts: 4
+  # Grasp candidates collected before the search stops (the planner default is
+  # 40). Fewer = faster planning; only the best few are ever tried.
+  max_candidates: 10
+  # Servo ranges (degrees) the arm was calibrated in; the twin plans only inside
+  # them. The 30 calibration touches used servo wrist flex ~20..70 and wrist
+  # roll 0..13; outside that the offsets are poorly known and grasps miss.
+  # Widen after calibrating with touches in other arm shapes.
+  # Where those ranges apply: "grasp" = only the grasp pose (where accuracy
+  # matters; carrying and the tray may use the full range, which the dino's
+  # top-down grasp needs), "all" = every pose of the plan (before 2026-12-09).
+  calibrated_range_scope: grasp
+  # Neighbouring objects (2026-12-09): every other detected item is an
+  # obstacle with an invisible clearance shell this much bigger on each side,
+  # which the arm and jaws must not touch (real arm error ~1 cm). 0 = off.
+  obstacle_clearance_m: [0.010, 0.005]   # tried in order: 10 mm, else 5 mm when objects stand close
+  # Two detections of different classes closer than this are one object
+  # labelled twice (YOLO saw the dino as "sunflower" too): the extra is dropped.
+  same_object_m: 0.03
+  calibrated_servo_range_deg:
+    wrist_flex: [12, 75]
+    wrist_roll: [-10, 25]
+  # Plan this far inside every joint limit (RobotControl refuses commands
+  # within 2 deg of a hardware limit).
+  joint_limit_margin_deg: 2.5
+  # Real-arm grasp tolerance. The joint calibration predicts unseen touches to
+  # ~11 mm (leave-one-out over the 30 touches; repeated touches of one spot
+  # differ by ~10 mm, so this is the floor of the touch method). The sim alone
+  # assumes <1 mm and put the fixed jaw 2 mm from the Reese's cup with the
+  # fingertips only 5 mm down its side: both miss on the real arm.
+  grasp_tolerance:
+    enabled: true
+    jaw_clearance_m: [0.011, 0.014, 0.008]   # gap fixed jaw <-> object; first is preferred
+    tip_above_table_m: 0.006                  # aim the fingertips this high for low objects
+    min_tip_above_table_m: 0.003              # never plan them lower
+    min_jaw_overlap_m: 0.009                  # fingertips at least this far below the object's top
+
+learning:
+  # Plan memory (plan_memory.py): a kernel nearest-neighbour model that learns
+  # from every simulated and real pick-and-place which grasp works where, and
+  # reuses the verified grasp + tray delivery for the next request.
+  enabled: true
+  memory_file: memory/plan_memory.json   # delete this file to forget everything
+  position_scale_m: 0.04     # examples ~4 cm away count ~60 %, 8 cm away ~14 %
+  yaw_scale_deg: 35          # same for a turned object (boxes only)
+  shrinkage: 0.3             # how much evidence a recipe needs before it is trusted
+  min_score: 0.05            # recipes with a lower expected reward are not tried
+  top_recipes: 3             # best remembered grasps handed to the simulation
+  predicted_attempts: 2      # simulated tries with them before the full search
+
+execution:
+  tick_s: 0.1                 # command period; robot_node runs at 10 Hz
+  # Joint speed comes from hardware_parameters.yaml safety.max_joint_velocity_deg
+  # unless you set a value here (deg/s). Start slow on the real arm.
+  # Speeds below are now what the arm really does. Before 2026-12-09 every
+  # command tick also waited ~0.24 s for feedback, so 25 deg/s ran at ~7 deg/s
+  # in stop-and-go jumps (old value: 25.0; backup: fetch.yaml.bak_before_learning_20261209).
+  max_joint_speed_deg_s: 30.0   # upper cap for any joint; driver limit is 50 (5 deg per 0.1 s step)
+  # Per joint [pan, lift, elbow, wrist_flex, wrist_roll], below what each
+  # really reached on 2026-12-09 (lift ~13, elbow ~22, others ~29 deg/s; the
+  # driver keeps each goal within 5 deg of the motor, so a slow joint lags).
+  joint_speed_deg_s: [28.0, 12.0, 20.0, 26.0, 28.0]   # raised 2026-12-09 (was [25, 10, 16, 22, 25]); stay under the measured maxima
+  max_joint_accel_deg_s2: 50.0  # smooth start/stop of every move (fastest joint; others in proportion)
+  fine_speed_deg_s: 10.0        # last move onto the object and down into the tray (was 8)
+  waypoint_pause_steps: 10      # sim pauses >= 10 steps (0.2 s) mark a waypoint: smooth stop there
+  gripper_speed_pct_s: 75.0     # was 60
+  settle_tolerance_deg: 1.5   # end-of-segment error accepted as "arrived" (2 deg at the shoulder ~ 8 mm at the gripper)
+  settle_timeout_s: 4.0
+  gravity_correction_gain: 0.5   # integral correction for servo sag at grasp/release
+  gravity_correction_max_deg: 4.0
+  # Pacing (2026-12-09): the lift raising the arm reaches only ~7 deg/s, and
+  # lagged 15 deg on the dino's return home -> "collision or stall" abort.
+  # While any joint is more than pace_slow_deg behind, the motion slows down
+  # (to pace_min_rate at pace_hold_deg) until it catches up. 0 = off.
+  pace_slow_deg: 6.0
+  pace_hold_deg: 10.0
+  pace_min_rate: 0.15
+  tracking_abort_deg: 12.0    # joint further than this from the command...
+  tracking_abort_time_s: 1.0  # ...for this long -> stop and hold (collision / stall)
+  grip_squeeze_pct: 10.0      # after the jaw stalls on the object, command this much tighter
+  # Per-object grip strength (1.0 = as above). The force follows the gap between
+  # where the jaw stopped on the object and the holding command; this scales it.
+  # Reese's 2026-12-09: held at 4.4 %, command 0 % felt too hard -> 0.9 (10 % softer).
+  grip_strength:
+    reeses: 0.8
+  empty_grasp_pct: 3.0        # jaw closed below this -> nothing was grasped
+  probe_hold_s: 20.0          # --probe: how long to stop at the grasp pose

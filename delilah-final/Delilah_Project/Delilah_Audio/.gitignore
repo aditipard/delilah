@@ -1,0 +1,34 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Pretrained Vosk model
+vosk-model-*/
+
+# Audio recordings
+*.wav
+*.mp3
+
+# VS Code local settings
+.vscode/
+
+# Environment variables and credentials
+.env
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Piper voice models
+piper_voices/
+
+# Generated audio files
+*.wav
+
+# Python cache
+__pycache__/
+*.pyc

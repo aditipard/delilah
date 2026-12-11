@@ -1,0 +1,14 @@
+[twin] wrist_flex limited to servo 12..75 deg (model 52..115)
+[twin] wrist_roll limited to servo -10..25 deg (model -40..-5)
+Traceback (most recent call last):
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 215, in <module>
+    main()
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 201, in main
+    node = DelilahFetch(execute=args.execute, view=args.view, probe=args.probe)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/delilah_fetch_node.py", line 39, in __init__
+    self.twin = DigitalTwin(self.config)
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/team5/Don-t-Lie-to-Delilah-CIndy/digital_twin.py", line 83, in __init__
+    open(self.config["vision"]["calib_yaml"])
+FileNotFoundError: [Errno 2] No such file or directory: '/home/team5/backups for Movement Delihkajsa/Delilah_Project/emotion_fetch/config/calib.yaml'

@@ -1,0 +1,46 @@
+[twin] wrist_flex limited at the grasp to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited at the grasp to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[learn] plan memory /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/memory/plan_memory.json: dino 47/62 ok, 5 grasps, reeses 31/41 ok, 5 grasps, sunflower 44/59 ok, 8 grasps, tissues 49/81 ok, 13 grasps
+[INFO] [1796947517.695801693] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796947566.119518896] [delilah_fetch]: STATUS busy:sunflower
+[INFO] [1796947568.203753850] [delilah_fetch]: sunflower seen at x=0.293 y=-0.030 m
+[twin] sunflower: vision [ 0.293 -0.03 ] -> center [ 0.331 -0.038], yaw 107 deg (visible width 0.09131642700399131)
+[twin] obstacle tissues at [ 0.295 -0.106], kept 10 mm clear
+[twin] obstacle dino at [0.304 0.102], kept 10 mm clear
+[learn] predicted grasp pitch-90_jaw30_z+55mm: expected reward +1.09 (evidence 1.99, nearest verified plan 0.3 cm away)
+[learn] predicted grasp pitch-90_jaw75_z+60mm: expected reward +1.03 (evidence 2.48, nearest verified plan 3.5 cm away)
+[learn] predicted grasp pitch-90_jaw0_z+50mm: expected reward +0.70 (evidence 0.96, nearest verified plan 4.2 cm away)
+
+===== GRASP PLANNING =====
+[learn] 4 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 4
+Checking candidate 1/4
+Pitch: -90.0
+Yaw offset: 60.0
+
+===== APPROACH =====
+Approach error (mm): 0.12062723449644837
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.49938321593911744
+Object displacement (mm): 1.6890655540890975e-10
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 44.543159528747175
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.02616509 0.00077899 0.14000252]
+
+===== PLANNING DELIVERY =====
+[learn] reusing remembered delivery 1 (release gap 18 mm)
+Using saved delivery trajectories after collision checks.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.2994715259747677
+
+===== LOWERING OBJECT =====

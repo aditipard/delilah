@@ -1,0 +1,31 @@
+[WARN] [1796948791.286363882] [robot_node]: MOTORS ARE ON. The arm follows arm_commands. Keep a hand on the power switch.
+[INFO] [1796948792.297495608] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948793.296097707] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948794.307948631] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948795.308336334] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948796.297037007] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948797.298340742] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948798.299311741] [robot_node]: Shoulder motor load: 0
+[INFO] [1796948799.297081192] [robot_node]: Shoulder motor load: -80
+[INFO] [1796948800.297273629] [robot_node]: Shoulder motor load: -24
+[INFO] [1796948801.296935953] [robot_node]: Shoulder motor load: -32
+[INFO] [1796948802.297083541] [robot_node]: Shoulder motor load: -32
+[INFO] [1796948803.296411981] [robot_node]: Shoulder motor load: -24
+Traceback (most recent call last):
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 164, in <module>
+    main()
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 153, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 907, in _spin_once_impl
+    handler, entity, node = self.wait_for_ready_callbacks(
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 877, in wait_for_ready_callbacks
+    return next(self._cb_iter)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 785, in _wait_for_ready_callbacks
+    raise ExternalShutdownException()
+rclpy.executors.ExternalShutdownException

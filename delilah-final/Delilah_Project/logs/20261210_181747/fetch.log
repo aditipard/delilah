@@ -1,0 +1,126 @@
+[twin] wrist_flex limited at the grasp to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited at the grasp to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[learn] plan memory /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/memory/plan_memory.json: dino 39/52 ok, 5 grasps, reeses 31/41 ok, 5 grasps, sunflower 40/55 ok, 7 grasps, tissues 47/79 ok, 13 grasps
+[INFO] [1796944671.207205156] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796944695.668860226] [delilah_fetch]: STATUS busy:sunflower
+[INFO] [1796944699.350718118] [delilah_fetch]: sunflower seen at x=0.365 y=-0.013 m
+[twin] sunflower: vision [ 0.365 -0.013] -> center [ 0.385 -0.015], yaw 84 deg (visible width 0.08621449198747104)
+[twin] obstacle tissues at [ 0.369 -0.112], kept 10 mm clear
+[twin] obstacle reeses at [0.348 0.078], kept 10 mm clear
+[twin] obstacle dino at [0.402 0.136], kept 10 mm clear
+[learn] predicted grasp pitch-90_jaw75_z+60mm: expected reward +0.64 (evidence 0.40, nearest verified plan 8.6 cm away)
+[learn] predicted grasp pitch-90_jaw75_z+55mm: expected reward +0.12 (evidence 0.04, nearest verified plan 10.2 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 10 mm from the neighbouring objects
+[twin] sunflower: vision [ 0.365 -0.013] -> center [ 0.385 -0.015], yaw 84 deg (visible width 0.08621449198747104)
+[twin] obstacle tissues at [ 0.369 -0.112], kept 5 mm clear
+[twin] obstacle reeses at [0.348 0.078], kept 5 mm clear
+[twin] obstacle dino at [0.402 0.136], kept 5 mm clear
+[learn] predicted grasp pitch-90_jaw75_z+60mm: expected reward +0.64 (evidence 0.40, nearest verified plan 8.6 cm away)
+[learn] predicted grasp pitch-90_jaw75_z+55mm: expected reward +0.12 (evidence 0.04, nearest verified plan 10.2 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 5 mm from the neighbouring objects
+[twin] searching for a new grasp keeping 5 mm from the neighbouring objects
+[twin] sunflower: vision [ 0.365 -0.013] -> center [ 0.385 -0.015], yaw 84 deg (visible width 0.08621449198747104)
+[twin] obstacle tissues at [ 0.369 -0.112], kept 5 mm clear
+[twin] obstacle reeses at [0.348 0.078], kept 5 mm clear
+[twin] obstacle dino at [0.402 0.136], kept 5 mm clear
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[INFO] [1796944714.884545164] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place: the sunflower is too far for its grasp: its near edge is ~30 cm in front of the arm's turntable centre; it worked in simulation up to 24 cm (move it about 6 cm closer) (15.4 s)
+[INFO] [1796944714.885139625] [delilah_fetch]: STATUS failed:sunflower:too_far
+[INFO] [1796945495.608883845] [delilah_fetch]: STATUS busy:sunflower
+[INFO] [1796945497.870161331] [delilah_fetch]: sunflower seen at x=0.340 y=-0.013 m
+[twin] sunflower: vision [ 0.34  -0.013] -> center [ 0.379 -0.017], yaw 114 deg (visible width 0.09787907345019072)
+[twin] obstacle tissues at [ 0.252 -0.065], kept 10 mm clear
+[twin] obstacle dino at [0.285 0.117], kept 10 mm clear
+[learn] predicted grasp pitch-90_jaw75_z+60mm: expected reward +0.61 (evidence 0.36, nearest verified plan 7.9 cm away)
+[learn] predicted grasp pitch-90_jaw75_z+55mm: expected reward +0.09 (evidence 0.03, nearest verified plan 9.5 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 10 mm from the neighbouring objects
+[twin] sunflower: vision [ 0.34  -0.013] -> center [ 0.379 -0.017], yaw 114 deg (visible width 0.09787907345019072)
+[twin] obstacle tissues at [ 0.252 -0.065], kept 5 mm clear
+[twin] obstacle dino at [0.285 0.117], kept 5 mm clear
+[learn] predicted grasp pitch-90_jaw75_z+60mm: expected reward +0.61 (evidence 0.36, nearest verified plan 7.9 cm away)
+[learn] predicted grasp pitch-90_jaw75_z+55mm: expected reward +0.09 (evidence 0.03, nearest verified plan 9.5 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 5 mm from the neighbouring objects
+[twin] searching for a new grasp keeping 5 mm from the neighbouring objects
+[twin] sunflower: vision [ 0.34  -0.013] -> center [ 0.379 -0.017], yaw 114 deg (visible width 0.09787907345019072)
+[twin] obstacle tissues at [ 0.252 -0.065], kept 5 mm clear
+[twin] obstacle dino at [0.285 0.117], kept 5 mm clear
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+Using top-down sunflower head grasp
+Adaptive grasp search: sunflower
+Searching height offset: 0.0 mm
+Searching height offset: -5.0 mm
+Searching height offset: 5.0 mm
+Adaptive attempts: 0
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[INFO] [1796945512.693748240] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place: the sunflower is too far for its grasp: its near edge is ~27 cm in front of the arm's turntable centre; it worked in simulation up to 24 cm (move it about 3 cm closer) (14.7 s)
+[INFO] [1796945512.694623935] [delilah_fetch]: STATUS failed:sunflower:too_far

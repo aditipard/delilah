@@ -1,0 +1,427 @@
+[twin] wrist_flex limited at the grasp to servo 12..75 deg (model 23..86)
+[twin] wrist_roll limited at the grasp to servo -10..25 deg (model -40..-5)
+[twin] real-arm grasp tolerance: fixed-jaw gap [11, 14, 8] mm, fingertips 6 mm above the table, at least 9 mm into the object
+[learn] plan memory /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/memory/plan_memory.json: dino 51/66 ok, 5 grasps, reeses 44/62 ok, 7 grasps, sunflower 53/71 ok, 8 grasps, tissues 52/84 ok, 13 grasps
+[INFO] [1796957685.234809942] [delilah_fetch]: Delilah fetch ready. Mode: EXECUTE (real arm moves). Waiting on /target_object
+[INFO] [1796957739.680302092] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796957751.723387904] [delilah_fetch]: reeses seen at x=0.270 y=0.068 m
+[twin] reeses: vision [0.27  0.068] -> center [0.306 0.069], yaw 108 deg (visible width 0.03590554247086119)
+[twin] obstacle sunflower at [ 0.269 -0.071], kept 10 mm clear
+[twin] obstacle tissues at [ 0.356 -0.02 ], kept 10 mm clear
+[twin] obstacle dino at [0.374 0.05 ], kept 10 mm clear
+[learn] predicted grasp pitch-75_jaw135_z-15mm: expected reward +0.66 (evidence 0.36, nearest verified plan 8.1 cm away)
+[learn] predicted grasp pitch-75_jaw150_z-10mm: expected reward +0.40 (evidence 7.28, nearest verified plan 0.2 cm away)
+[learn] predicted grasp pitch-90_jaw150_z-10mm: expected reward +0.39 (evidence 2.46, nearest verified plan 3.7 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 10 mm from the neighbouring objects
+[twin] reeses: vision [0.27  0.068] -> center [0.306 0.069], yaw 108 deg (visible width 0.03590554247086119)
+[twin] obstacle sunflower at [ 0.269 -0.071], kept 5 mm clear
+[twin] obstacle tissues at [ 0.356 -0.02 ], kept 5 mm clear
+[twin] obstacle dino at [0.374 0.05 ], kept 5 mm clear
+[learn] predicted grasp pitch-75_jaw135_z-15mm: expected reward +0.66 (evidence 0.36, nearest verified plan 8.1 cm away)
+[learn] predicted grasp pitch-75_jaw150_z-10mm: expected reward +0.40 (evidence 7.28, nearest verified plan 0.2 cm away)
+[learn] predicted grasp pitch-90_jaw150_z-10mm: expected reward +0.39 (evidence 2.46, nearest verified plan 3.7 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 5 mm from the neighbouring objects
+[twin] searching for a new grasp keeping 5 mm from the neighbouring objects
+[twin] reeses: vision [0.27  0.068] -> center [0.306 0.069], yaw 108 deg (visible width 0.03590554247086119)
+[twin] obstacle sunflower at [ 0.269 -0.071], kept 5 mm clear
+[twin] obstacle tissues at [ 0.356 -0.02 ], kept 5 mm clear
+[twin] obstacle dino at [0.374 0.05 ], kept 5 mm clear
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+Straight-down grasp: jaw yaw offset 66 deg keeps the wrist roll untwisted
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Searching height offset: 16.1 mm
+Searching height offset: 9.1 mm
+Searching height offset: 20.1 mm
+Adaptive attempts: 288
+Screened candidates: 0
+Straight-down grasp: jaw yaw offset 66 deg keeps the wrist roll untwisted
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Searching height offset: 16.1 mm
+Searching height offset: 9.1 mm
+Searching height offset: 20.1 mm
+Adaptive attempts: 288
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no plan from the quick search (10 grasps); searching all 40
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+Straight-down grasp: jaw yaw offset 66 deg keeps the wrist roll untwisted
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Searching height offset: 16.1 mm
+Searching height offset: 9.1 mm
+Searching height offset: 20.1 mm
+Adaptive attempts: 288
+Screened candidates: 0
+Straight-down grasp: jaw yaw offset 66 deg keeps the wrist roll untwisted
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Searching height offset: 16.1 mm
+Searching height offset: 9.1 mm
+Searching height offset: 20.1 mm
+Adaptive attempts: 288
+Screened candidates: 0
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[twin] no straight-down grasp for the reeses; trying tilted grasps (a neighbour is too close for the vertical gripper)
+[twin] reeses: vision [0.27  0.068] -> center [0.306 0.069], yaw 108 deg (visible width 0.03590554247086119)
+[twin] obstacle sunflower at [ 0.269 -0.071], kept 10 mm clear
+[twin] obstacle tissues at [ 0.356 -0.02 ], kept 10 mm clear
+[twin] obstacle dino at [0.374 0.05 ], kept 10 mm clear
+[learn] predicted grasp pitch-75_jaw135_z-15mm: expected reward +0.66 (evidence 0.36, nearest verified plan 8.1 cm away)
+[learn] predicted grasp pitch-75_jaw150_z-10mm: expected reward +0.40 (evidence 7.28, nearest verified plan 0.2 cm away)
+[learn] predicted grasp pitch-90_jaw150_z-10mm: expected reward +0.39 (evidence 2.46, nearest verified plan 3.7 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 3 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 3
+Checking candidate 1/3
+Checking candidate 2/3
+Checking candidate 3/3
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 10 mm from the neighbouring objects
+[twin] reeses: vision [0.27  0.068] -> center [0.306 0.069], yaw 108 deg (visible width 0.03590554247086119)
+[twin] obstacle sunflower at [ 0.269 -0.071], kept 5 mm clear
+[twin] obstacle tissues at [ 0.356 -0.02 ], kept 5 mm clear
+[twin] obstacle dino at [0.374 0.05 ], kept 5 mm clear
+[learn] predicted grasp pitch-75_jaw135_z-15mm: expected reward +0.66 (evidence 0.36, nearest verified plan 8.1 cm away)
+[learn] predicted grasp pitch-75_jaw150_z-10mm: expected reward +0.40 (evidence 7.28, nearest verified plan 0.2 cm away)
+[learn] predicted grasp pitch-90_jaw150_z-10mm: expected reward +0.39 (evidence 2.46, nearest verified plan 3.7 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 3 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 3
+Checking candidate 1/3
+Checking candidate 2/3
+Checking candidate 3/3
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 5 mm from the neighbouring objects
+[INFO] [1796957793.192615038] [delilah_fetch]: Twin: simulation could not find a safe pick-and-place: the dino (7 cm away) too close to the reeses for the gripper; move them a few cm apart (41.3 s)
+[INFO] [1796957793.193098593] [delilah_fetch]: STATUS failed:reeses:too_close
+[INFO] [1796957901.668855724] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796957913.687544665] [delilah_fetch]: STATUS failed:reeses:not_seen
+[INFO] [1796958003.725414895] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796958015.745426764] [delilah_fetch]: STATUS failed:reeses:not_seen
+[INFO] [1796958078.739501837] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796958090.741847734] [delilah_fetch]: reeses seen at x=0.250 y=0.073 m
+[twin] reeses: vision [0.25  0.073] -> center [0.284 0.077], yaw 113 deg (visible width 0.04013348287473993)
+[twin] obstacle sunflower at [ 0.347 -0.09 ], kept 10 mm clear
+[twin] obstacle tissues at [ 0.31  -0.007], kept 10 mm clear
+[twin] obstacle dino at [0.421 0.128], kept 10 mm clear
+[learn] predicted grasp pitch-75_jaw150_z-10mm: expected reward +0.49 (evidence 7.43, nearest verified plan 2.0 cm away)
+[learn] predicted grasp pitch-75_jaw135_z-15mm: expected reward +0.39 (evidence 0.14, nearest verified plan 9.6 cm away)
+[learn] predicted grasp pitch-90_jaw150_z-10mm: expected reward +0.37 (evidence 1.89, nearest verified plan 4.7 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 10 mm from the neighbouring objects
+[twin] reeses: vision [0.25  0.073] -> center [0.284 0.077], yaw 113 deg (visible width 0.04013348287473993)
+[twin] obstacle sunflower at [ 0.347 -0.09 ], kept 5 mm clear
+[twin] obstacle tissues at [ 0.31  -0.007], kept 5 mm clear
+[twin] obstacle dino at [0.421 0.128], kept 5 mm clear
+[learn] predicted grasp pitch-75_jaw150_z-10mm: expected reward +0.49 (evidence 7.43, nearest verified plan 2.0 cm away)
+[learn] predicted grasp pitch-75_jaw135_z-15mm: expected reward +0.39 (evidence 0.14, nearest verified plan 9.6 cm away)
+[learn] predicted grasp pitch-90_jaw150_z-10mm: expected reward +0.37 (evidence 1.89, nearest verified plan 4.7 cm away)
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+[learn] 0 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 0
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 5 mm from the neighbouring objects
+[twin] searching for a new grasp keeping 5 mm from the neighbouring objects
+[twin] reeses: vision [0.25  0.073] -> center [0.284 0.077], yaw 113 deg (visible width 0.04013348287473993)
+[twin] obstacle sunflower at [ 0.347 -0.09 ], kept 5 mm clear
+[twin] obstacle tissues at [ 0.31  -0.007], kept 5 mm clear
+[twin] obstacle dino at [0.421 0.128], kept 5 mm clear
+[twin] real arm pose is not collision-free in the model; the arm will first move to the ready pose [ -0.1 -96.9  90.   77.9 -17.7]
+
+===== GRASP PLANNING =====
+Straight-down grasp: jaw yaw offset 67 deg keeps the wrist roll untwisted
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Adaptive attempts: 21
+Kinematic candidates: 12
+Checking candidate 1/12
+Pitch: -90
+Yaw offset: 66.9
+
+===== APPROACH =====
+Approach error (mm): 0.3287690385466227
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.5087551930554947
+Object displacement (mm): 5.204170427930421e-15
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 78.01287833642468
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.00805065 0.00040748 0.10461957]
+
+===== PLANNING DELIVERY =====
+[learn] reusing remembered delivery 1 (release gap 24 mm)
+Using saved delivery trajectories after collision checks.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.14460605909790267
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.3128012515973358
+Actual release gap (mm): 23.817613785162315
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.1  0.05]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.13471655127880994
+Object stationary: True
+Object speed (m/s, rad/s): 0.0 0.0
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.03678749999999999, 'distance': -0.00013471655127878494}, {'geometry': 'tray_bottom', 'normal_force': 0.0367875, 'distance': -0.00013471655127878573}, {'geometry': 'tray_bottom', 'normal_force': 0.0367875, 'distance': -0.00013471655127878567}, {'geometry': 'tray_bottom', 'normal_force': 0.036787499999999994, 'distance': -0.00013471655127878489}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[INFO] [1796958111.739429439] [delilah_fetch]: Twin: plan ready: 1953 sim steps (20.9 s)
+[arm] executing 11 moves, ~30 s of motion (joint limits [30, 13, 22, 28, 30] deg/s, 15 deg/s near the object/tray, accel 80 deg/s^2)
+[arm] moving to the ready pose first
+[arm] waypoint reached: joint errors [ 0.   0.2 -1.2 -0.3  0.1] deg, sag correction [ 0.3  0.3 -1.4 -0.3  0.3]
+[arm] waypoint reached: joint errors [-0.7 -0.6  1.5 -0.1 -0.5] deg, sag correction [ 0.3  0.3 -1.4 -0.3  0.3]
+[probe] joints planned [-20.8  32.7  18.7  53.6 -28.6]  measured [-20.1  33.3  17.2  53.7 -28.1]
+[probe] gripper vs plan (mm): forward +5, left -1, up +1  (total 5 mm)
+[grip] object held at 13.8 %, holding command 5.8 % (grip strength 80 %)
+[arm] waypoint reached: joint errors [-0.3 -0.9  0.7  0.1 -0.4] deg, sag correction [-0.  -0.2 -0.7 -0.4  0.1]
+[arm] slowed to 50% for a lagging joint
+[arm] slowed to 81% for a lagging joint
+[arm] waypoint reached: joint errors [ 0.5 -0.2  0.7 -0.1  0.6] deg, sag correction [-0.  -0.2 -0.7 -0.4  0.1]
+[arm] home: gripper to 4.7 %
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261210_220152_reeses.csv
+[INFO] [1796958151.937696806] [delilah_fetch]: Plan memory updated: real_done
+[INFO] [1796958151.938145083] [delilah_fetch]: STATUS done:reeses
+[INFO] [1796958213.851760583] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796958225.890843704] [delilah_fetch]: reeses seen at x=0.262 y=0.067 m
+[twin] reeses: vision [0.262 0.067] -> center [0.297 0.069], yaw 109 deg (visible width 0.03902273685926676)
+[twin] obstacle sunflower at [ 0.336 -0.088], kept 10 mm clear
+[twin] obstacle tissues at [ 0.302 -0.009], kept 10 mm clear
+[twin] obstacle dino at [0.452 0.092], kept 10 mm clear
+[learn] predicted grasp pitch-90_jaw150_z-15mm: expected reward +0.80 (evidence 2.59, nearest verified plan 1.6 cm away)
+[learn] predicted grasp pitch-75_jaw135_z-15mm: expected reward +0.62 (evidence 0.31, nearest verified plan 8.3 cm away)
+[learn] predicted grasp pitch-75_jaw150_z-10mm: expected reward +0.44 (evidence 7.39, nearest verified plan 0.9 cm away)
+
+===== GRASP PLANNING =====
+[learn] 1 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 1
+Checking candidate 1/1
+Pitch: -90.0
+Yaw offset: 66.9
+
+===== APPROACH =====
+Approach error (mm): 0.321578850512417
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.5169288204425136
+Object displacement (mm): 8.673617379884035e-15
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 78.02786975230393
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [0.00811708 0.00037866 0.10466101]
+
+===== PLANNING DELIVERY =====
+[learn] reusing remembered delivery 1 (release gap 23 mm)
+Using saved delivery trajectories after collision checks.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.20461851334509526
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.37056277517376934
+Actual release gap (mm): 23.720840744865942
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.1  0.05]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.1347165512787943
+Object stationary: True
+Object speed (m/s, rad/s): 0.0 0.0
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.0367874999999999, 'distance': -0.00013471655127878662}, {'geometry': 'tray_bottom', 'normal_force': 0.03678749999999997, 'distance': -0.00013471655127878692}, {'geometry': 'tray_bottom', 'normal_force': 0.036787499999999994, 'distance': -0.00013471655127878676}, {'geometry': 'tray_bottom', 'normal_force': 0.03678749999999992, 'distance': -0.00013471655127878646}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[learn] predicted grasp verified in simulation
+[INFO] [1796958238.992692869] [delilah_fetch]: Twin: plan ready: 1968 sim steps (13.0 s)
+[arm] executing 11 moves, ~30 s of motion (joint limits [30, 13, 22, 28, 30] deg/s, 15 deg/s near the object/tray, accel 80 deg/s^2)
+[arm] waypoint reached: joint errors [-0.5 -0.3  0.1 -0.4 -0.2] deg, sag correction [0. 0. 0. 0. 0.]
+[probe] joints planned [-17.6  36.3  12.2  56.4 -27.7]  measured [-17.1  36.6  12.2  56.8 -27.5]
+[probe] gripper vs plan (mm): forward -1, left -2, up -1  (total 3 mm)
+[grip] object held at 13.3 %, holding command 5.3 % (grip strength 80 %)
+[arm] waypoint reached: joint errors [-0.3 -0.2  0.  -0.5 -0.1] deg, sag correction [0. 0. 0. 0. 0.]
+[arm] slowed to 54% for a lagging joint
+[arm] slowed to 81% for a lagging joint
+[arm] waypoint reached: joint errors [ 0.4 -0.4  0.  -0.5  0.6] deg, sag correction [0. 0. 0. 0. 0.]
+[arm] home: gripper to 4.7 %
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261210_220359_reeses.csv
+[INFO] [1796958277.367121592] [delilah_fetch]: Plan memory updated: real_done
+[INFO] [1796958277.367942434] [delilah_fetch]: STATUS done:reeses
+[INFO] [1796958342.859313268] [delilah_fetch]: STATUS busy:reeses
+[INFO] [1796958354.898630928] [delilah_fetch]: reeses seen at x=0.307 y=0.108 m
+[twin] reeses: vision [0.307 0.108] -> center [0.34  0.113], yaw 115 deg (visible width 0.04455787593489968)
+[twin] obstacle sunflower at [ 0.333 -0.087], kept 10 mm clear
+[twin] obstacle tissues at [ 0.298 -0.011], kept 10 mm clear
+[twin] obstacle dino at [0.447 0.093], kept 10 mm clear
+[learn] predicted grasp pitch-90_jaw150_z-15mm: expected reward +0.97 (evidence 1.11, nearest verified plan 6.2 cm away)
+[learn] predicted grasp pitch-75_jaw150_z-15mm: expected reward +0.38 (evidence 0.91, nearest verified plan 4.8 cm away)
+[learn] predicted grasp pitch-75_jaw150_z-10mm: expected reward +0.36 (evidence 4.61, nearest verified plan 0.6 cm away)
+
+===== GRASP PLANNING =====
+[learn] 1 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 1
+Checking candidate 1/1
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 10 mm from the neighbouring objects
+[twin] reeses: vision [0.307 0.108] -> center [0.34  0.113], yaw 115 deg (visible width 0.04455787593489968)
+[twin] obstacle sunflower at [ 0.333 -0.087], kept 5 mm clear
+[twin] obstacle tissues at [ 0.298 -0.011], kept 5 mm clear
+[twin] obstacle dino at [0.447 0.093], kept 5 mm clear
+[learn] predicted grasp pitch-90_jaw150_z-15mm: expected reward +0.97 (evidence 1.11, nearest verified plan 6.2 cm away)
+[learn] predicted grasp pitch-75_jaw150_z-15mm: expected reward +0.38 (evidence 0.91, nearest verified plan 4.8 cm away)
+[learn] predicted grasp pitch-75_jaw150_z-10mm: expected reward +0.36 (evidence 4.61, nearest verified plan 0.6 cm away)
+
+===== GRASP PLANNING =====
+[learn] 1 predicted grasp(s) solved by inverse kinematics
+Kinematic candidates: 1
+Checking candidate 1/1
+FAILED: No screened grasp found
+[learn] no predicted grasp passed; running the full grasp search
+[twin] no remembered grasp keeps 5 mm from the neighbouring objects
+[twin] searching for a new grasp keeping 5 mm from the neighbouring objects
+[twin] reeses: vision [0.307 0.108] -> center [0.34  0.113], yaw 115 deg (visible width 0.04455787593489968)
+[twin] obstacle sunflower at [ 0.333 -0.087], kept 5 mm clear
+[twin] obstacle tissues at [ 0.298 -0.011], kept 5 mm clear
+[twin] obstacle dino at [0.447 0.093], kept 5 mm clear
+
+===== GRASP PLANNING =====
+Straight-down grasp: jaw yaw offset 68 deg keeps the wrist roll untwisted
+Adaptive grasp search: reeses
+Searching height offset: 12.1 mm
+Screened candidates: 4
+Screened candidates: 8
+Screened candidates: 12
+Adaptive attempts: 29
+Kinematic candidates: 12
+Checking candidate 1/12
+Pitch: -90
+Yaw offset: 72.9
+
+===== APPROACH =====
+Approach error (mm): 0.19072512784121995
+
+===== GRASP POSITION =====
+Grasp error (mm): 0.562452945899008
+Object displacement (mm): 1.3877787807814457e-14
+
+===== CLOSING GRIPPER =====
+Both jaw contacts established.
+
+===== LIFTING =====
+Object lift height (mm): 76.49585390635951
+Object retained: True
+
+===== CAPTURING CARRIED OBJECT =====
+Relative object position: [ 0.0069744  -0.00014665  0.10492522]
+
+===== PLANNING DELIVERY =====
+[learn] reusing remembered delivery 1 (release gap 23 mm)
+Using saved delivery trajectories after collision checks.
+
+===== TRANSPORTING OBJECT =====
+Transport error (mm): 0.28903639729541597
+
+===== LOWERING OBJECT =====
+Release pose error (mm): 0.22314873795213613
+Actual release gap (mm): 22.985584641784797
+
+===== RELEASING OBJECT =====
+
+===== DELIVERY VERIFICATION =====
+Object inside tray: True
+Tray edge margin (mm): [0.1  0.05]
+Bounding-box bottom estimate: True
+Contact with tray bottom: True
+Bottom clearance error (mm): -0.1347165512787926
+Object stationary: True
+Object speed (m/s, rad/s): 0.0 0.0
+Object released: True
+Object contacts: [{'geometry': 'tray_bottom', 'normal_force': 0.03678750000000006, 'distance': -0.00013471655127878483}, {'geometry': 'tray_bottom', 'normal_force': 0.036787500000000084, 'distance': -0.00013471655127878516}, {'geometry': 'tray_bottom', 'normal_force': 0.036787500000000056, 'distance': -0.00013471655127878583}, {'geometry': 'tray_bottom', 'normal_force': 0.03678750000000004, 'distance': -0.0001347165512787855}]
+
+===== RETRACTING GRIPPER =====
+
+===== RETURNING HOME =====
+
+PICK AND PLACE: PASSED
+[INFO] [1796958377.516190101] [delilah_fetch]: Twin: plan ready: 2017 sim steps (22.5 s)
+[arm] executing 12 moves, ~33 s of motion (joint limits [30, 13, 22, 28, 30] deg/s, 15 deg/s near the object/tray, accel 80 deg/s^2)
+[arm] waypoint reached: joint errors [-0.2  0.   0.1 -1.2 -0. ] deg, sag correction [-0.1  0.1  0.1 -1.1 -0.2]
+[probe] joints planned [-23.2  65.8 -41.   80.1 -21.9]  measured [-23.   65.8 -41.1  81.3 -21.8]
+[probe] gripper vs plan (mm): forward -2, left -2, up +0  (total 3 mm)
+[grip] object held at 12.7 %, holding command 4.7 % (grip strength 80 %)
+[arm] tick log: /home/team5/delilah-final/Don-t-Lie-to-Delilah-CIndy/logs/20261210_220617_reeses.csv
+[ERROR] [1796958410.473781420] [delilah_fetch]: Fetch stopped: arm is 12.2 deg from its command (collision or stall)
+[INFO] [1796958411.116992444] [delilah_fetch]: Plan memory updated: real_failed
+[INFO] [1796958411.117787132] [delilah_fetch]: STATUS failed:reeses:arm is 12.2 deg from its command (collision or stall)

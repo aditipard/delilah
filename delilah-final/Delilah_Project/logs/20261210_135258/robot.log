@@ -1,0 +1,141 @@
+[WARN] [1796928781.398483225] [robot_node]: MOTORS ARE ON. The arm follows arm_commands. Keep a hand on the power switch.
+[INFO] [1796928783.723961102] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928785.722650823] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928787.723097629] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928789.722276060] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928791.732324963] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928793.724682048] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928795.723961074] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928797.730022290] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928799.724820055] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928801.739002352] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928803.737608453] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928805.724994409] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928807.736111140] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928809.727820630] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928811.723981506] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928813.741125295] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928815.725730017] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928817.728977831] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928819.729008940] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928821.733960563] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928823.729961763] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928825.730120915] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928827.823635376] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928829.822970992] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928831.822160354] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928833.822666849] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928835.822155829] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928837.822725398] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928839.822727400] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928841.823157867] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928843.823755839] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928845.923858793] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928847.925400971] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928849.935659212] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928851.922408554] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928853.924409865] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928855.922670347] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928857.925418647] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928859.925323786] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928861.923973242] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928863.925039973] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928865.924498017] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928867.922443629] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928869.924450711] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928871.922069437] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928873.922119078] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928875.922099859] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928877.925031606] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928879.922208847] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928881.921982419] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928883.922120060] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928885.922170464] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928887.925720976] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928889.928017279] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928891.922354644] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928893.922002447] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928895.922858591] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928897.922619367] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928899.922133506] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928901.923043735] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928903.922261910] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928905.922757269] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928907.922227361] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928909.923677496] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928911.922567115] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928913.923968446] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928915.922008996] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928917.922712784] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928919.922177232] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928921.922790933] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928923.922714378] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928925.926664940] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928927.923517715] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928929.922059162] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928931.924325055] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928933.922020773] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928935.922762437] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928937.922232256] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928939.922242773] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928941.922558083] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928943.924531972] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928945.924993657] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928947.928187881] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928949.925810130] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928951.922569144] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928953.925567080] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928955.930570600] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928957.923506101] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928959.922935712] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928961.925937155] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928963.922172400] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928965.922590591] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928967.925685645] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928969.931174624] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928971.932925782] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928973.929399258] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928975.925962691] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928977.933046549] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928979.925534170] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928981.935750064] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928983.924136445] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928985.928974024] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928987.932948136] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928989.924038092] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928991.924035233] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928993.928107759] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928995.924246552] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928997.933752531] [robot_node]: Shoulder motor load: 0
+[INFO] [1796928999.923622249] [robot_node]: Shoulder motor load: 0
+[INFO] [1796929001.930525160] [robot_node]: Shoulder motor load: 0
+[INFO] [1796929003.934991225] [robot_node]: Shoulder motor load: 0
+[INFO] [1796929005.930994272] [robot_node]: Shoulder motor load: 0
+[INFO] [1796929007.927027457] [robot_node]: Shoulder motor load: 0
+[INFO] [1796929009.933064245] [robot_node]: Shoulder motor load: 0
+Traceback (most recent call last):
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 164, in <module>
+    main()
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 153, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 918, in _spin_once_impl
+    raise handler.exception()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+    await call_coroutine()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 454, in _execute
+    await await_or_execute(tmr.callback)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/home/team5/delilah/src/lekiwi_ros/lekiwi_ros/robot_node.py", line 131, in on_timer
+    self.arm_state_pub.publish(Float64MultiArray(data=self.read_arm()))
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/publisher.py", line 70, in publish
+    self.__publisher.publish(msg)
+rclpy._rclpy_pybind11.RCLError: Failed to publish: publisher's context is invalid, at ./src/rcl/publisher.c:423

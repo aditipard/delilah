@@ -1,0 +1,15 @@
+# Delilah Facial Expression Recognition
+# Tested with Python 3.14.7
+
+# Facial expression recognition
+deepface==0.0.105
+
+# Numerical processing
+numpy==2.5.5
+
+# Neural network inference
+onnxruntime==1.32.0
+
+# OpenCV is installed separately to avoid
+# conflicts between GUI and headless packages.
+# Tested GUI version: opencv-contrib-python==5.1.0.95
